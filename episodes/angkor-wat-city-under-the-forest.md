@@ -64,6 +64,44 @@ No narrator or voice is generated in this production packet. Add the eventual na
 
 ## Full narration script / edit guide
 
+## Timed narration script — 6:00 master
+
+Each scene is 12 seconds. Read at approximately 115–125 words per minute, leaving a brief breath at each scene boundary. Do not render these lines into VideoExpress; add them later as a separate narration track.
+
+| Timecode | Scene | Narration |
+|---|---|---|
+| 00:00–00:12 | S01 | Angkor Wat is often imagined as a solitary temple. Archaeology now places it inside a much larger urban landscape. |
+| 00:12–00:24 | S02 | Under today’s forest are roads, ponds, embankments and house platforms—traces of a settlement that stone monuments alone could not reveal. |
+| 00:24–00:36 | S03 | LiDAR sends laser pulses through vegetation and measures the ground below. At Angkor, it changed the map. |
+| 00:36–00:48 | S04 | The first major modern campaign surveyed about 370 square kilometres, linking temples to the landscape around them. |
+| 00:48–01:00 | S05 | Most Angkorian homes were made from wood, bamboo and thatch. The buildings vanished, but their raised earth platforms endured. |
+| 01:00–01:12 | S06 | Inside Angkor Wat’s enclosure, a regular pattern of mounds and depressions suggests that activity and residence surrounded the sacred centre. |
+| 01:12–01:24 | S07 | An earth mound is not automatically a house. It is evidence of activity, interpreted through excavation, dating and comparison. |
+| 01:24–01:36 | S08 | Trenches, ceramics, soil layers and plant remains bring domestic life into a landscape once described mainly through kings and temples. |
+| 01:36–01:48 | S09 | Archaeobotanical research suggests that Angkorian communities depended on more than rice, combining gardens, fish, palms and diverse resources. |
+| 01:48–02:00 | S10 | Canals, reservoirs, ponds and embankments connected homes, fields and temples across the plain. |
+| 02:00–02:12 | S11 | But Angkor’s water system was not one perfect machine. It changed over time, responding to local needs, rainfall and repair. |
+| 02:12–02:24 | S12 | Angkor Wat stood within a wider civic landscape, connected by paths and water to Angkor Thom and settlements beyond. |
+| 02:24–02:36 | S13 | Greater Angkor covered roughly three thousand square kilometres in the demographic models used by researchers. |
+| 02:36–02:48 | S14 | One Science Advances model estimates that seven hundred thousand to nine hundred thousand people lived across the region at its height. |
+| 02:48–03:00 | S15 | That is a modelled range, not a census. It describes a dispersed metropolis rather than a dense stone city. |
+| 03:00–03:12 | S16 | Angkor Wat was built under Suryavarman the Second in the early twelfth century, when this wider landscape was already active. |
+| 03:12–03:24 | S17 | The bas-reliefs preserve valuable clues about costume and ceremony, but they are not photographs of ordinary life. |
+| 03:24–03:36 | S18 | Reconstructed people, clothing and houses must therefore remain informed interpretations, not claims of recovered footage. |
+| 03:36–03:48 | S19 | Inside the enclosure, habitation and activity areas suggest that sacred space and lived space overlapped. |
+| 03:48–04:00 | S20 | Ta Prohm’s institutions required food, labour, craft, storage and movement. Monuments depended on people who rarely appear in royal narratives. |
+| 04:00–04:12 | S21 | New excavation at Ta Prohm has brought broken Buddha sculpture back into focus, reconnecting fragments separated across generations. |
+| 04:12–04:24 | S22 | Near Angkor Thom’s north gate, newly reported guardian statues show how even familiar monuments can still yield archaeological surprises. |
+| 04:24–04:36 | S23 | Metal production was another part of the urban system, linking workshops to copper, tin, gold and other materials from distant regions. |
+| 04:36–04:48 | S24 | Angkor was a society of farmers, builders, ritual specialists, craft workers, administrators and families—not one undifferentiated crowd. |
+| 04:48–05:00 | S25 | The same infrastructure that enabled growth could become vulnerable when rainfall shifted and maintenance became uneven. |
+| 05:00–05:12 | S26 | Collapse was not a single day. Archaeology points to gradual, unequal changes across different parts of the landscape. |
+| 05:12–05:24 | S27 | After political power moved south, Angkor Wat continued to matter, and parts of its enclosure were used again. |
+| 05:24–05:36 | S28 | LiDAR reveals shapes, but it cannot automatically identify every house, date or person. Excavation remains essential. |
+| 05:36–05:48 | S29 | The major discovery is not one lost palace. It is the recognition of a vast urban and agricultural system around the temple. |
+| 05:48–06:00 | S30 | Angkor Wat now appears not as an isolated wonder, but as one surviving centre of a city hidden in plain sight. |
+
+
 The following lines are a narration-ready script. They are not to be rendered into the VideoExpress scenes. Each line is timed to a 12-second scene; the final voice edit can adjust pauses and phrasing.
 
 ### S01 — A temple mistaken for a city
