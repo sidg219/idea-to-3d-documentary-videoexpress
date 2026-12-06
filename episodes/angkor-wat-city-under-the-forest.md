@@ -1,582 +1,469 @@
-# Angkor Wat Was a City — The Settlement Beneath the Forest
+# Angkor Wat Alive — Reimagining a Sacred City
 
 ## Production card
+- Runtime: exactly 5:00
+- Structure: 30 clips × exactly 10 seconds
+- Format: 16:9 master; crop-safe for 9:16
+- Approach: no-face documentary led by immersive, clearly labelled imaginary reconstructions
+- Period: Khmer Angkor, primarily 1100–1200 CE
+- Narration: Indian-English female voice, Pema in VoiSpark, calm and reflective
 
-- Theme: Recent archaeological discoveries reshaping our understanding of Angkor Wat and Greater Angkor
-- Documentary type: historical archaeology / urbanism / landscape archaeology
-- Runtime: 5 minutes
-- Format: 16:9 landscape documentary master; crop-safe for 9:16 if needed
-- Audience: general documentary audience
-- Production workflow: [Idea-to-3D Documentary VideoExpress](https://github.com/sidg219/idea-to-3d-documentary-videoexpress)
-- Narration: intentionally omitted; add later in edit
-- Presenter: none
-- Face policy: no on-screen presenter or talking head; reconstructed Khmer people may appear in observational, non-heroic shots
-- Period reconstruction window: approximately 1100–1200 CE where specified
-- Research cutoff: December 2026
-
-## Logline
-
-LiDAR, excavation, environmental science and demographic modelling have transformed Angkor Wat from an isolated temple image into one part of a vast, low-density urban and agricultural landscape.
-
-## Documentary framing
-
-The film separates three visual categories:
-
-1. **Measured evidence:** LiDAR terrain, excavations, artefacts, relief details and present-day ruins.
-2. **Interpretive reconstruction:** houses, roads, water use, workshops and human activity inferred from archaeological patterns.
-3. **Modelled scale:** population and regional settlement represented as estimates, never as exact census data.
-
-No reconstructed scene should be presented as recovered footage. Use a restrained visual language: evidence is sharp and documentary; interpretation is warm but slightly translucent or gently stylised; uncertainty is shown through dissolves, outlines or incomplete forms.
-
-## Research and evidence notes
-
-- The 2013 PNAS LiDAR study used a 370 km² survey and identified a previously undocumented, formally planned urban landscape integrated with major temples, while also revealing large-scale human modification of the landscape. [PubMed record](https://pubmed.ncbi.nlm.nih.gov/23847206/) · [Open-access article](https://pmc.ncbi.nlm.nih.gov/articles/PMC3732978/)
-- The 2015 expanded Cambodian Archaeological LiDAR Initiative reached about 2,000 km², described by APSARA material as the largest archaeological LiDAR acquisition of its kind. [APSARA/ICC report](https://apsaraauthority.gov.kh/wp-content/uploads/2021/08/20-Years-of-International-Cooperation-for-Conservation-and-Sustainable-Development-_ICC_ENGLISH_compressed.pdf)
-- A Science Advances demographic model combined LiDAR, excavation data, radiocarbon dates and machine learning, estimating approximately 700,000–900,000 inhabitants in the 3,000 km² Greater Angkor Region at its height. Treat this as a model with uncertainty, not a precise count. [Science Advances study](https://doi.org/10.1126/sciadv.abf8441)
-- Research on habitation inside Angkor Wat’s enclosure identifies mound-depression patterns and archaeological evidence for residential occupation. [Residential patterning study](https://discovery.ucl.ac.uk/id/eprint/10156136/) · [Antiquity overview](https://www.cambridge.org/core/journals/antiquity/article/landscape-of-angkor-wat-redefined/F3F0731A514E338A76DA8A906458A890)
-- Archaeobotanical and geoarchaeological work at Angkor Wat and Ta Prohm examines domestic mounds and foodways, cautioning against reducing Angkorian subsistence to rice alone. [Archaeobotanical study](https://www.sciencedirect.com/science/article/pii/S2352226720300258)
-- Research on Angkor Wat’s temple occupation argues for long-term landscape use, continued ideological importance and later residential re-use rather than a single clean abandonment. [PNAS occupation study](https://doi.org/10.1073/pnas.1821879116)
-- APSARA reported 2024 discoveries of naga-Buddha fragments at Ta Prohm and a 2025 excavation report on a Buddha torso matching pieces preserved from earlier work. [2024 APSARA report](https://apsaraauthority.gov.kh/2024/09/17/discovery-of-naga-buddha-statue-fragments/) · [2025 APSARA report](https://apsaraauthority.gov.kh/2025/03/10/the-second-phase-of-excavations-at-ta-prohm-temple-unearthed-a-buddha-statue/)
-- AP reported a 2024 discovery of sandstone guardian statues near Angkor Thom’s north gate. [Associated Press report](https://apnews.com/article/a4a679c624fa8f73d12d65a13bb8be92)
-- Recent reporting on the Langau research project describes archaeological work on metal production and raw-material networks around Angkor. Use this as a research lead and avoid claiming a complete reconstruction of the foundry. [Le Monde report](https://www.lemonde.fr/en/science/article/2024/04/21/inside-the-foundry-of-angkor-s-kings_6669084_1650684.html)
-
-## Character and world locks
-
-### NO-FACE-DOC — documentary viewpoint
-
-No presenter, no talking head, no lip-synced narrator, no identifiable host. Use aerials, maps, artefacts, hands, backs, silhouettes, cropped bodies, excavation details and environmental movement. People may appear in reconstructed scenes, but the camera must privilege work, landscape and material evidence over celebrity-like faces.
-
-### KHMER-1100 — reconstructed Khmer people, 1100–1200 CE
-
-Use Khmer faces, Khmer hair, historically grounded jewellery and wrapped sampot-style lower garments informed by Angkorian sculpture and reliefs. Vary age, build, complexion and social role. Use wood, bamboo, stone, bronze, clay, plant fibre and woven textiles. No modern shirts, trousers, zippers, plastic, concrete, wheels, tools or hairstyles. Do not exoticise or make every person a warrior, dancer or royal figure.
-
-## World Lock
-
-Greater Angkor, northwestern Cambodia, with Angkor Wat, its moat and enclosure, Angkor Thom, Ta Prohm, canals, ponds, rice fields, tree-covered settlement mounds and tropical lowland forest. For reconstructed scenes dated 1100–1200 CE, use Khmer faces, Khmer hair and jewellery, wrapped sampot-style lower garments and period-grounded wooden, bamboo, stone and bronze materials. Keep reconstructions visually distinct from measured archaeological evidence.
-
-## Style Lock
-
-Custom 3D documentary animation; no presenter; no talking head; no on-screen narrator; cinematic but evidence-led; physically plausible tropical light; historically grounded Khmer architecture and material culture; no photorealism; no modern objects; no fantasy Southeast Asian mash-up; no readable text or logos.
-
-## Voice and registry update
-
-No narrator or voice is generated in this production packet. Add the eventual narrator in post-production. Do not add a voice ID to the registry until a specific narrator is selected.
-
-## Full narration script / edit guide
-
-## Timed VoiceSpark narration script — 5:00 master
+## Creative objective
 
-Use one line per 10-second clip. Generate exactly 30 separate narration segments, preserving the numbering and timecodes. Target a calm documentary delivery of approximately 110–120 words per minute; leave a short natural pause at each boundary. Do not add an intro, outro or extra words beyond these 30 segments.
+This remake prioritises what viewers might have experienced inside and around Angkor Wat: ritual, processions, craftsmanship, food, water, music, household work and social life. Archaeology is the guardrail, not the main character. Every reconstructed action is an informed visualisation, never recovered footage. Add a post-production label: “Dramatised reconstruction based on archaeological evidence.”
 
-| Timecode | Clip | VoiceSpark narration |
-|---|---|---|
-| 00:00–00:10 | S01 | Angkor Wat was not an isolated temple. Archaeology now places it inside a much larger urban landscape. |
-| 00:10–00:20 | S02 | Under the forest are roads, ponds, embankments and house platforms—traces that stone monuments alone could not reveal. |
-| 00:20–00:30 | S03 | LiDAR sends laser pulses through vegetation and measures the ground below. At Angkor, it changed the map. |
-| 00:30–00:40 | S04 | The first major campaign surveyed about 370 square kilometres, linking temples to the landscape around them. |
-| 00:40–00:50 | S05 | Most homes were made from wood, bamboo and thatch. The buildings vanished, but their raised platforms endured. |
-| 00:50–01:00 | S06 | Inside Angkor Wat, regular mounds and depressions suggest that activity and residence surrounded the sacred centre. |
-| 01:00–01:10 | S07 | An earth mound is not automatically a house. It is evidence interpreted through excavation, dating and comparison. |
-| 01:10–01:20 | S08 | Trenches, ceramics, soil layers and plant remains bring domestic life into a landscape once described through kings. |
-| 01:20–01:30 | S09 | Angkorian communities depended on more than rice, combining gardens, fish, palms and other resources. |
-| 01:30–01:40 | S10 | Canals, reservoirs, ponds and embankments connected homes, fields and temples across the plain. |
-| 01:40–01:50 | S11 | But Angkor’s water system was not one perfect machine. It changed with rainfall, local needs and repair. |
-| 01:50–02:00 | S12 | Angkor Wat stood within a wider civic landscape connected by paths and water to Angkor Thom and beyond. |
-| 02:00–02:10 | S13 | Greater Angkor covered roughly three thousand square kilometres in the demographic models used by researchers. |
-| 02:10–02:20 | S14 | One model estimates that seven hundred thousand to nine hundred thousand people lived across the region at its height. |
-| 02:20–02:30 | S15 | That is a modelled range, not a census. It describes a dispersed metropolis rather than a dense stone city. |
-| 02:30–02:40 | S16 | Angkor Wat was built under Suryavarman the Second in the early twelfth century, within an active landscape. |
-| 02:40–02:50 | S17 | Bas-reliefs preserve clues about costume and ceremony, but they are not photographs of ordinary life. |
-| 02:50–03:00 | S18 | Reconstructed people, clothing and houses must remain informed interpretations, not recovered footage. |
-| 03:00–03:10 | S19 | Inside the enclosure, habitation and activity areas suggest that sacred space and lived space overlapped. |
-| 03:10–03:20 | S20 | Ta Prohm required food, labour, craft, storage and movement. Monuments depended on people rarely named in royal stories. |
-| 03:20–03:30 | S21 | New excavation at Ta Prohm has brought broken Buddha sculpture back into focus, reconnecting fragments across generations. |
-| 03:30–03:40 | S22 | Near Angkor Thom’s north gate, guardian statues show that familiar monuments can still yield archaeological surprises. |
-| 03:40–03:50 | S23 | Metal production was part of the urban system, linking workshops to copper, tin, gold and distant materials. |
-| 03:50–04:00 | S24 | Angkor was a society of farmers, builders, ritual specialists, craft workers, administrators and families. |
-| 04:00–04:10 | S25 | The infrastructure that enabled growth could become vulnerable when rainfall shifted and maintenance became uneven. |
-| 04:10–04:20 | S26 | Collapse was not a single day. Archaeology points to gradual, unequal changes across the landscape. |
-| 04:20–04:30 | S27 | After political power moved south, Angkor Wat continued to matter, and parts of its enclosure were reused. |
-| 04:30–04:40 | S28 | LiDAR reveals shapes, but it cannot identify every house, date or person. Excavation remains essential. |
-| 04:40–04:50 | S29 | The major discovery is not one lost palace. It is a vast urban and agricultural system around the temple. |
-| 04:50–05:00 | S30 | Angkor Wat was one surviving centre of a city hidden in plain sight. |
+## Evidence frame
 
-## Scene map
+LiDAR revealed a formally planned urban landscape integrated with Angkor Wat and other temples: [PNAS LiDAR study](https://pmc.ncbi.nlm.nih.gov/articles/PMC3732978/). A demographic model estimates roughly 700,000–900,000 people across a 3,000 km² Greater Angkor region; present this as a model, not a census: [Science Advances](https://doi.org/10.1126/sciadv.abf8441). Angkor Wat was commissioned by Suryavarman II in the early twelfth century: [National Library of Australia](https://www.library.gov.au/learn/digital-classroom/angkorkhmer-empire-802-1431/building-angkor). Research indicates occupation and later reuse in the temple landscape: [PNAS occupation study](https://doi.org/10.1073/pnas.1821879116). APSARA reported Ta Prohm Buddha fragments in 2024 and a matching torso in 2025: [2024 report](https://apsaraauthority.gov.kh/2024/09/17/discovery-of-naga-buddha-statue-fragments/) · [2025 report](https://apsaraauthority.gov.kh/2025/03/10/the-second-phase-of-excavations-at-ta-prohm-temple-unearthed-a-buddha-statue/). Guardian statues near Angkor Thom were reported in 2024: [AP report](https://apnews.com/article/a4a679c624fa8f73d12d65a13bb8be92).
 
-| Scene | Timecode | Beat | Evidence status |
-|---|---:|---|---|
-| S01 | 00:00–00:10 | A temple mistaken for a city | Evidence + reconstruction |
-| S02 | 00:10–00:20 | The forest is not empty | Evidence + reconstruction |
-| S03 | 00:20–00:30 | How LiDAR changes the map | Evidence + reconstruction |
-| S04 | 00:30–00:40 | The 2012 survey | Evidence + reconstruction |
-| S05 | 00:40–00:50 | A city without stone houses | Evidence + reconstruction |
-| S06 | 00:50–01:00 | The grid inside Angkor Wat | Evidence + reconstruction |
-| S07 | 01:00–01:10 | A mound is not a house | Evidence + reconstruction |
-| S08 | 01:10–01:20 | Excavating domestic life | Evidence + reconstruction |
-| S09 | 01:20–01:30 | Rice was not the whole story | Evidence + reconstruction |
-| S10 | 01:30–01:40 | The water network | Evidence + reconstruction |
-| S11 | 01:40–01:50 | Not simply a hydraulic machine | Evidence + reconstruction |
-| S12 | 01:50–02:00 | Angkor Wat and the civic landscape | Evidence + reconstruction |
-| S13 | 02:00–02:10 | The 3000-square-kilometre region | Evidence + reconstruction |
-| S14 | 02:10–02:20 | Seven to nine hundred thousand | Evidence + reconstruction |
-| S15 | 02:20–02:30 | A low-density metropolis | Evidence + reconstruction |
-| S16 | 02:30–02:40 | Angkor Wat’s 12th-century setting | Evidence + reconstruction |
-| S17 | 02:40–02:50 | What the bas-reliefs can and cannot tell us | Evidence + reconstruction |
-| S18 | 02:50–03:00 | Khmer clothing, reconstructed cautiously | Evidence + reconstruction |
-| S19 | 03:00–03:10 | A temple enclosure with residents | Evidence + reconstruction |
-| S20 | 03:10–03:20 | Ta Prohm and the people who sustained it | Evidence + reconstruction |
-| S21 | 03:20–03:30 | The fragmentary Buddha | Evidence + reconstruction |
-| S22 | 03:30–03:40 | The guardians at Angkor Thom | Evidence + reconstruction |
-| S23 | 03:40–03:50 | Metal, craft and production | Evidence + reconstruction |
-| S24 | 03:50–04:00 | A settlement of many occupations | Evidence + reconstruction |
-| S25 | 04:00–04:10 | Climate and infrastructure under pressure | Evidence + reconstruction |
-| S26 | 04:10–04:20 | Collapse is not a single day | Evidence + reconstruction |
-| S27 | 04:20–04:30 | Temple occupation after political change | Evidence + reconstruction |
-| S28 | 04:30–04:40 | What the map still cannot answer | Evidence + reconstruction |
-| S29 | 04:40–04:50 | A city hidden in plain sight | Evidence + reconstruction |
-| S30 | 04:50–05:00 | The new Angkor | Evidence + reconstruction |
-| S30 | 04:50–05:00 | The new Angkor | Evidence-led conclusion |
+## Locks
 
-# Sequential scene production prompts
+- **No-face:** no presenter, talking head or lip-sync; show backs, silhouettes, hands, shadowed profiles and group movement.
+- **Khmer reconstruction:** Khmer faces and hair; period-grounded wrapped garments, jewellery and textiles informed by Angkorian sculpture and reliefs; wood, bamboo, sandstone, bronze, clay and plant fibre. No modern clothing, plastic, concrete, electric light or fantasy armour.
+- **World:** intact Angkor Wat with moat, galleries, causeways, towers and courtyards; surrounding low-density homes, gardens, palms, ponds, rice plots and paths.
+- **Style:** custom 3D documentary animation, cinematic but evidence-led, culturally grounded, no text/logos/watermarks, no photorealism. Reconstructions warm and slightly soft; evidence cooler and sharper.
 
-## S01 — A temple mistaken for a city
+## 5:00 narration and scene plan
 
-**Duration and narration:** 10 seconds. For generations, Angkor Wat was treated mainly as an isolated monument. New mapping and excavation have changed the question: what kind of settlement surrounded it? Narration is added later; do not generate speech or lip sync.
+| Clip | Time | Title | Exact narration | Visual focus |
+|---|---:|---|---|---|
+| S01 | 00:00–00:10 | Entering a living temple | “Imagine entering Angkor Wat in the twelfth century—not as a ruin, but as a living sacred world.” | dawn reveal of intact Angkor Wat, processional figures in silhouette |\n| S02 | 00:10–00:20 | The western approach | “Across the moat, processions, boats and workers move toward the western gate as morning begins.” | western causeway with Khmer pilgrims, porters and attendants |\n| S03 | 00:20–00:30 | Ritual begins | “Drums and conch calls carry through the galleries while priests prepare offerings for Vishnu.” | priests arranging flowers, lamps and vessels in a gallery |\n| S04 | 00:30–00:40 | Incense in the galleries | “Oil lamps flicker beneath carved lintels; incense rises into corridors built for ritual movement.” | hands, incense smoke, oil lamps and carved stone |\n| S05 | 00:40–00:50 | Crossing the naga causeway | “At the causeway, pilgrims cross water between naga balustrades, entering a carefully ordered cosmos.” | naga balustrades and a slow ceremonial procession |\n| S06 | 00:50–01:00 | Life inside the enclosure | “Inside the first enclosure, servants, guards and visitors share a busy world of sacred routine.” | courtyard activity with guards, servants and visitors |\n| S07 | 01:00–01:10 | Colour on stone | “Stone galleries glow with painted colour in imagination: reds, blues and golds now mostly lost.” | imagined painted sandstone details in reds, blues and golds |\n| S08 | 01:10–01:20 | Building the sacred mountain | “Carvers shape sandstone nearby, while measurements and ropes guide the temple’s continuing construction.” | stone carvers, ropes, measuring rods and unfinished blocks |\n| S09 | 01:20–01:30 | Moving the temple | “Elephants, carts and human shoulders carry stone, timber, food and water through the temple grounds.” | elephants, sledges, baskets and workers moving materials |\n| S10 | 01:30–01:40 | Homes beyond the walls | “Beyond the sanctuary, wooden homes stand on platforms among gardens, palms, ponds and shade trees.” | raised wooden homes, gardens and ponds beyond the enclosure |\n| S11 | 01:40–01:50 | Household work | “Families cook, weave, repair tools and prepare food—the ordinary work that makes ritual possible.” | family cooking, weaving and repairing baskets |\n| S12 | 01:50–02:00 | Food and water | “Farmers bring rice and vegetables; fishers return from ponds and channels woven through the settlement.” | farmers, fishers and carriers moving food and water |\n| S13 | 02:00–02:10 | Music at dusk | “At dusk, dancers and musicians perform in a courtyard, while worshippers gather around lamps.” | lamps, musicians and dancers in a courtyard |\n| S14 | 02:10–02:20 | Reading the reliefs | “Bas-reliefs show gods, kings and ceremonies, but they do not record every ordinary Angkorian life.” | macro relief details intercut with anonymous daily activity |\n| S15 | 02:20–02:30 | Reconstruction with humility | “So this scene is informed imagination: Khmer faces, clothing and gestures reconstructed with humility.” | translucent reconstruction over present ruins |\n| S16 | 02:30–02:40 | The upper sanctuary | “At the central sanctuary, priests climb toward Vishnu’s image as sunlight enters the upper gallery.” | priests and worshippers ascending toward Vishnu |\n| S17 | 02:40–02:50 | A machine for devotion | “The temple is both monument and machine for movement—stairs, courtyards, thresholds and repeated acts of devotion.” | stairs, thresholds and repeated ritual movement |\n| S18 | 02:50–03:00 | Sacred water | “Water reflects the towers, linking the sacred mountain idea to the engineered landscape around it.” | towers reflected in water and lotus ponds |\n| S19 | 03:00–03:10 | The hidden landscape | “LiDAR later revealed that this landscape extended far beyond the visible stone, across hidden roads and mounds.” | LiDAR terrain lines emerging from forest |\n| S20 | 03:10–03:20 | Homes beside holiness | “Archaeologists found that habitation patterns existed even inside Angkor Wat’s enclosure, close to sacred space.” | archaeological mounds and cautious domestic reconstruction |\n| S21 | 03:20–03:30 | Ta Prohm’s daily life | “At Ta Prohm, food, storage, craft and labour sustained the temple and its communities every day.” | Ta Prohm stores, kitchens and workers beneath trees |\n| S22 | 03:30–03:40 | The Buddha fragments | “Recent excavation there matched fragments of a Buddha statue, showing how broken pieces can reconnect history.” | hands matching sandstone torso, hand and foot fragments |\n| S23 | 03:40–03:50 | Guardians at Angkor Thom | “Near Angkor Thom, newly reported guardian statues remind us that famous monuments still hold surprises.” | guardian statues, trench and measured recording |\n| S24 | 03:50–04:00 | The craft economy | “Metalworkers, potters, carpenters and stoneworkers supplied an urban world whose houses rarely survived.” | metal workshop with furnace, bronze and clay moulds |\n| S25 | 04:00–04:10 | People inside the model | “Models estimate a vast, dispersed Greater Angkor—but numbers matter only when we imagine the people within them.” | wide low-density settlement montage |\n| S26 | 04:10–04:20 | Water under pressure | “Monsoon rain fills reservoirs; dry months test channels, embankments and the labour required to maintain them.” | monsoon rain, reservoir and repaired embankment |\n| S27 | 04:20–04:30 | Gradual transformation | “Angkor’s transformation was gradual, uneven and complex—not a single day when a city simply vanished.” | activity thinning in one area while shrines continue |\n| S28 | 04:30–04:40 | Continuing significance | “Even as political power shifted, Angkor Wat remained a place of memory, worship and reuse.” | later worshippers and reused spaces |\n| S29 | 04:40–04:50 | Evidence and imagination | “Archaeology cannot recover every voice, face or moment; it gives us evidence from which to imagine carefully.” | map, trench, ceramics and soil profile |\n| S30 | 04:50–05:00 | A glimpse of the past | “Angkor Wat was one sacred centre in a living city—and now, through reconstruction, we can glimpse its past.” | final dawn aerial of temple and imagined living landscape |\n
+## Universal VideoExpress prompt
 
-**Image prompt:**
+For each row, create one starting image and one multishot clip. Every clip is exactly 10 seconds. Use this starting-image prompt, replacing the bracketed fields:
 
-> Custom 3D documentary animation; no presenter; no talking head; no on-screen narrator; cinematic but evidence-led; physically plausible tropical light; historically grounded Khmer architecture and material culture; no photorealism; no modern objects; no fantasy Southeast Asian mash-up; no readable text or logos. Greater Angkor, northwestern Cambodia, with Angkor Wat, its moat and enclosure, Angkor Thom, Ta Prohm, canals, ponds, rice fields, tree-covered settlement mounds and tropical lowland forest. For reconstructed scenes dated 1100–1200 CE, use Khmer faces, Khmer hair and jewellery, wrapped sampot-style lower garments and period-grounded wooden, bamboo, stone and bronze materials. Keep reconstructions visually distinct from measured archaeological evidence. Scene S01: Dawn aerial of Angkor Wat’s towers and moat, then a slow pullback revealing faint geometry beyond the temple enclosure; no presenter, no text. Camera, composition and lighting should make the archaeological claim legible while keeping any reconstruction clearly interpretive.  Exclude modern clothing, modern buildings, electrical infrastructure, tourists, vehicles, logos, captions, subtitles, watermarks and readable text.
+> Custom 3D documentary animation, no presenter, no talking head, no lip sync, no readable text, no logos, no watermark. Reconstruct Angkor Wat and its surrounding Khmer settlement in 1100–1200 CE using Khmer faces, period-grounded wrapped garments, jewellery, timber, bamboo, sandstone, bronze, clay and tropical Cambodian light. No modern objects or fantasy styling. Scene [S##]: [VISUAL FOCUS]. Show people from behind, in silhouette, in profile shadow or with faces secondary to work and ritual. This is an informed reconstruction, not recovered footage.
 
-**Paired VideoExpress image-to-multishot prompt:**
+Use this paired image-to-multishot prompt:
 
-> S01 — Camera glides above the towers, hard cut to the moat, hard cut to a widening terrain view where lines emerge beneath translucent vegetation. Keep the camera documentary and observational, with no presenter and no generated narration. Use only natural environmental sound placeholders—wind, insects, water, tools or distant human activity—and leave the final audio track open for the later narrator. End in this outgoing state: The monument becomes one element in a much larger landscape.
+> S##, exactly 10 seconds: [SHOT 1]. A hard cut transitions to [SHOT 2]. A hard cut transitions to [SHOT 3 if needed]. Preserve architecture, costume, lighting and material continuity. No presenter, no lip sync, no generated speech. Use subtle environmental sound only—water, insects, footsteps, tools, lamps and distant drums—and leave narration space for the locked Pema voice.
 
-**Transition to S02:** The monument becomes one element in a much larger landscape.
+## Scene-by-scene production direction
 
-## S02 — The forest is not empty
+### S01 — Entering a living temple
 
-**Duration and narration:** 10 seconds. The tropical forest concealed low earthworks, roads, ponds and house platforms. Their survival in the ground, rather than in standing walls, made the wider city difficult to see. Narration is added later; do not generate speech or lip sync.
+**Duration:** exactly 10 seconds.
 
-**Image prompt:**
+**Image prompt focus:** dawn reveal of intact Angkor Wat, processional figures in silhouette. Use the universal prompt and locks above; keep the reconstruction visibly interpretive and no-face.
 
-> Custom 3D documentary animation; no presenter; no talking head; no on-screen narrator; cinematic but evidence-led; physically plausible tropical light; historically grounded Khmer architecture and material culture; no photorealism; no modern objects; no fantasy Southeast Asian mash-up; no readable text or logos. Greater Angkor, northwestern Cambodia, with Angkor Wat, its moat and enclosure, Angkor Thom, Ta Prohm, canals, ponds, rice fields, tree-covered settlement mounds and tropical lowland forest. For reconstructed scenes dated 1100–1200 CE, use Khmer faces, Khmer hair and jewellery, wrapped sampot-style lower garments and period-grounded wooden, bamboo, stone and bronze materials. Keep reconstructions visually distinct from measured archaeological evidence. Scene S02: LiDAR-style topographic visualization dissolving from dense forest to a monochrome elevation model around Angkor Wat. Camera, composition and lighting should make the archaeological claim legible while keeping any reconstruction clearly interpretive.  Exclude modern clothing, modern buildings, electrical infrastructure, tourists, vehicles, logos, captions, subtitles, watermarks and readable text.
+**Narrator:** Indian-English female narrator, Pema voice, calm reflective documentary delivery.
 
-**Paired VideoExpress image-to-multishot prompt:**
+**Exact narration:** “Imagine entering Angkor Wat in the twelfth century—not as a ruin, but as a living sacred world.”
 
-> S02 — Leaves ripple in the foreground; the camera descends through canopy; hard cut to bare-earth relief; hard cut to highlighted embankment lines. Keep the camera documentary and observational, with no presenter and no generated narration. Use only natural environmental sound placeholders—wind, insects, water, tools or distant human activity—and leave the final audio track open for the later narrator. End in this outgoing state: Move from the visible temple to invisible archaeology.
+**Video action:** Start on dawn reveal of intact Angkor Wat, processional figures in silhouette; hard cut to a close material or human action; hard cut toward the next scene. Keep one clear action, no presenter, no lip-sync, and environmental sound only.
 
-**Transition to S03:** Move from the visible temple to invisible archaeology.
+**Transition:** Let the movement, light, water or material from this scene motivate the next scene.
 
-## S03 — How LiDAR changes the map
+### S02 — The western approach
 
-**Duration and narration:** 10 seconds. Airborne laser scanning measures the ground beneath vegetation. At Angkor, it revealed planned urban features that conventional surface observation had missed. Narration is added later; do not generate speech or lip sync.
+**Duration:** exactly 10 seconds.
 
-**Image prompt:**
+**Image prompt focus:** western causeway with Khmer pilgrims, porters and attendants. Use the universal prompt and locks above; keep the reconstruction visibly interpretive and no-face.
 
-> Custom 3D documentary animation; no presenter; no talking head; no on-screen narrator; cinematic but evidence-led; physically plausible tropical light; historically grounded Khmer architecture and material culture; no photorealism; no modern objects; no fantasy Southeast Asian mash-up; no readable text or logos. Greater Angkor, northwestern Cambodia, with Angkor Wat, its moat and enclosure, Angkor Thom, Ta Prohm, canals, ponds, rice fields, tree-covered settlement mounds and tropical lowland forest. For reconstructed scenes dated 1100–1200 CE, use Khmer faces, Khmer hair and jewellery, wrapped sampot-style lower garments and period-grounded wooden, bamboo, stone and bronze materials. Keep reconstructions visually distinct from measured archaeological evidence. Scene S03: Stylized documentary reconstruction of a survey aircraft crossing Cambodian forest, with a clean, non-branded laser-pulse visualization and map layers. Camera, composition and lighting should make the archaeological claim legible while keeping any reconstruction clearly interpretive.  Exclude modern clothing, modern buildings, electrical infrastructure, tourists, vehicles, logos, captions, subtitles, watermarks and readable text.
+**Narrator:** Indian-English female narrator, Pema voice, calm reflective documentary delivery.
 
-**Paired VideoExpress image-to-multishot prompt:**
+**Exact narration:** “Across the moat, processions, boats and workers move toward the western gate as morning begins.”
 
-> S03 — Aircraft passes; laser pulses descend; hard cut to point cloud; hard cut to a precise terrain model with temple footprints. Keep the camera documentary and observational, with no presenter and no generated narration. Use only natural environmental sound placeholders—wind, insects, water, tools or distant human activity—and leave the final audio track open for the later narrator. End in this outgoing state: Transition from method to discovery.
+**Video action:** Start on western causeway with Khmer pilgrims, porters and attendants; hard cut to a close material or human action; hard cut toward the next scene. Keep one clear action, no presenter, no lip-sync, and environmental sound only.
 
-**Transition to S04:** Transition from method to discovery.
+**Transition:** Let the movement, light, water or material from this scene motivate the next scene.
 
-## S04 — The 2012 survey
+### S03 — Ritual begins
 
-**Duration and narration:** 10 seconds. The first major Angkor LiDAR campaign covered about 370 square kilometres and transformed the map of the central archaeological landscape. Narration is added later; do not generate speech or lip sync.
+**Duration:** exactly 10 seconds.
 
-**Image prompt:**
+**Image prompt focus:** priests arranging flowers, lamps and vessels in a gallery. Use the universal prompt and locks above; keep the reconstruction visibly interpretive and no-face.
 
-> Custom 3D documentary animation; no presenter; no talking head; no on-screen narrator; cinematic but evidence-led; physically plausible tropical light; historically grounded Khmer architecture and material culture; no photorealism; no modern objects; no fantasy Southeast Asian mash-up; no readable text or logos. Greater Angkor, northwestern Cambodia, with Angkor Wat, its moat and enclosure, Angkor Thom, Ta Prohm, canals, ponds, rice fields, tree-covered settlement mounds and tropical lowland forest. For reconstructed scenes dated 1100–1200 CE, use Khmer faces, Khmer hair and jewellery, wrapped sampot-style lower garments and period-grounded wooden, bamboo, stone and bronze materials. Keep reconstructions visually distinct from measured archaeological evidence. Scene S04: Animated map of the survey area expanding around Angkor Wat, Angkor Thom and neighbouring temple zones; keep labels minimal and documentary-like. Camera, composition and lighting should make the archaeological claim legible while keeping any reconstruction clearly interpretive.  Exclude modern clothing, modern buildings, electrical infrastructure, tourists, vehicles, logos, captions, subtitles, watermarks and readable text.
+**Narrator:** Indian-English female narrator, Pema voice, calm reflective documentary delivery.
 
-**Paired VideoExpress image-to-multishot prompt:**
+**Exact narration:** “Drums and conch calls carry through the galleries while priests prepare offerings for Vishnu.”
 
-> S04 — Map boundary draws itself; hard cut to forest canopy; hard cut to revealed grids and mounds. Keep the camera documentary and observational, with no presenter and no generated narration. Use only natural environmental sound placeholders—wind, insects, water, tools or distant human activity—and leave the final audio track open for the later narrator. End in this outgoing state: The survey scale prepares the viewer for the settlement scale.
+**Video action:** Start on priests arranging flowers, lamps and vessels in a gallery; hard cut to a close material or human action; hard cut toward the next scene. Keep one clear action, no presenter, no lip-sync, and environmental sound only.
 
-**Transition to S05:** The survey scale prepares the viewer for the settlement scale.
+**Transition:** Let the movement, light, water or material from this scene motivate the next scene.
 
-## S05 — A city without stone houses
+### S04 — Incense in the galleries
 
-**Duration and narration:** 10 seconds. The people of Angkor mostly lived in houses built from organic materials. Wood, thatch and bamboo disappeared, but the raised mounds and ponds around them remained. Narration is added later; do not generate speech or lip sync.
+**Duration:** exactly 10 seconds.
 
-**Image prompt:**
+**Image prompt focus:** hands, incense smoke, oil lamps and carved stone. Use the universal prompt and locks above; keep the reconstruction visibly interpretive and no-face.
 
-> Custom 3D documentary animation; no presenter; no talking head; no on-screen narrator; cinematic but evidence-led; physically plausible tropical light; historically grounded Khmer architecture and material culture; no photorealism; no modern objects; no fantasy Southeast Asian mash-up; no readable text or logos. Greater Angkor, northwestern Cambodia, with Angkor Wat, its moat and enclosure, Angkor Thom, Ta Prohm, canals, ponds, rice fields, tree-covered settlement mounds and tropical lowland forest. For reconstructed scenes dated 1100–1200 CE, use Khmer faces, Khmer hair and jewellery, wrapped sampot-style lower garments and period-grounded wooden, bamboo, stone and bronze materials. Keep reconstructions visually distinct from measured archaeological evidence. Scene S05: Evidence-led reconstruction: Khmer residents seen from behind and in profile around raised wooden houses, wearing historically grounded 12th-century sampot-style clothing; do not show modern objects. Camera, composition and lighting should make the archaeological claim legible while keeping any reconstruction clearly interpretive.  Exclude modern clothing, modern buildings, electrical infrastructure, tourists, vehicles, logos, captions, subtitles, watermarks and readable text.
+**Narrator:** Indian-English female narrator, Pema voice, calm reflective documentary delivery.
 
-**Paired VideoExpress image-to-multishot prompt:**
+**Exact narration:** “Oil lamps flicker beneath carved lintels; incense rises into corridors built for ritual movement.”
 
-> S05 — Hands place a wooden post; hard cut to a raised floor above wet ground; hard cut to a mound and pond seen from above. Keep the camera documentary and observational, with no presenter and no generated narration. Use only natural environmental sound placeholders—wind, insects, water, tools or distant human activity—and leave the final audio track open for the later narrator. End in this outgoing state: The absent house is inferred from surviving traces.
+**Video action:** Start on hands, incense smoke, oil lamps and carved stone; hard cut to a close material or human action; hard cut toward the next scene. Keep one clear action, no presenter, no lip-sync, and environmental sound only.
 
-**Transition to S06:** The absent house is inferred from surviving traces.
+**Transition:** Let the movement, light, water or material from this scene motivate the next scene.
 
-## S06 — The grid inside Angkor Wat
+### S05 — Crossing the naga causeway
 
-**Duration and narration:** 10 seconds. Within the temple enclosure, LiDAR shows a regular pattern of mounds and depressions. Archaeologists interpret many of these features as residential or activity areas, not empty ceremonial space. Narration is added later; do not generate speech or lip sync.
+**Duration:** exactly 10 seconds.
 
-**Image prompt:**
+**Image prompt focus:** naga balustrades and a slow ceremonial procession. Use the universal prompt and locks above; keep the reconstruction visibly interpretive and no-face.
 
-> Custom 3D documentary animation; no presenter; no talking head; no on-screen narrator; cinematic but evidence-led; physically plausible tropical light; historically grounded Khmer architecture and material culture; no photorealism; no modern objects; no fantasy Southeast Asian mash-up; no readable text or logos. Greater Angkor, northwestern Cambodia, with Angkor Wat, its moat and enclosure, Angkor Thom, Ta Prohm, canals, ponds, rice fields, tree-covered settlement mounds and tropical lowland forest. For reconstructed scenes dated 1100–1200 CE, use Khmer faces, Khmer hair and jewellery, wrapped sampot-style lower garments and period-grounded wooden, bamboo, stone and bronze materials. Keep reconstructions visually distinct from measured archaeological evidence. Scene S06: Topographic plan of Angkor Wat’s enclosure with mound-depression grid highlighted, then a restrained 3D reconstruction of wooden houses between trees. Camera, composition and lighting should make the archaeological claim legible while keeping any reconstruction clearly interpretive.  Exclude modern clothing, modern buildings, electrical infrastructure, tourists, vehicles, logos, captions, subtitles, watermarks and readable text.
+**Narrator:** Indian-English female narrator, Pema voice, calm reflective documentary delivery.
 
-**Paired VideoExpress image-to-multishot prompt:**
+**Exact narration:** “At the causeway, pilgrims cross water between naga balustrades, entering a carefully ordered cosmos.”
 
-> S06 — Camera tracks along the grid; hard cut to mound shadows; hard cut to house platforms with people shown small and non-heroic. Keep the camera documentary and observational, with no presenter and no generated narration. Use only natural environmental sound placeholders—wind, insects, water, tools or distant human activity—and leave the final audio track open for the later narrator. End in this outgoing state: The sacred enclosure also had lived space.
+**Video action:** Start on naga balustrades and a slow ceremonial procession; hard cut to a close material or human action; hard cut toward the next scene. Keep one clear action, no presenter, no lip-sync, and environmental sound only.
 
-**Transition to S07:** The sacred enclosure also had lived space.
+**Transition:** Let the movement, light, water or material from this scene motivate the next scene.
 
-## S07 — A mound is not a house
+### S06 — Life inside the enclosure
 
-**Duration and narration:** 10 seconds. An earth mound is evidence of activity, not a preserved building. The documentary must distinguish what is measured from what is reconstructed. Narration is added later; do not generate speech or lip sync.
+**Duration:** exactly 10 seconds.
 
-**Image prompt:**
+**Image prompt focus:** courtyard activity with guards, servants and visitors. Use the universal prompt and locks above; keep the reconstruction visibly interpretive and no-face.
 
-> Custom 3D documentary animation; no presenter; no talking head; no on-screen narrator; cinematic but evidence-led; physically plausible tropical light; historically grounded Khmer architecture and material culture; no photorealism; no modern objects; no fantasy Southeast Asian mash-up; no readable text or logos. Greater Angkor, northwestern Cambodia, with Angkor Wat, its moat and enclosure, Angkor Thom, Ta Prohm, canals, ponds, rice fields, tree-covered settlement mounds and tropical lowland forest. For reconstructed scenes dated 1100–1200 CE, use Khmer faces, Khmer hair and jewellery, wrapped sampot-style lower garments and period-grounded wooden, bamboo, stone and bronze materials. Keep reconstructions visually distinct from measured archaeological evidence. Scene S07: Split-screen evidence graphic: LiDAR mound, excavation section, ceramic fragments and an imagined stilt-house reconstruction labelled visually only by contrasting treatment, with no on-screen text. Camera, composition and lighting should make the archaeological claim legible while keeping any reconstruction clearly interpretive.  Exclude modern clothing, modern buildings, electrical infrastructure, tourists, vehicles, logos, captions, subtitles, watermarks and readable text.
+**Narrator:** Indian-English female narrator, Pema voice, calm reflective documentary delivery.
 
-**Paired VideoExpress image-to-multishot prompt:**
+**Exact narration:** “Inside the first enclosure, servants, guards and visitors share a busy world of sacred routine.”
 
-> S07 — Slow macro pass over soil and ceramics; hard cut to excavation layers; hard cut to a translucent reconstruction fading at the edges. Keep the camera documentary and observational, with no presenter and no generated narration. Use only natural environmental sound placeholders—wind, insects, water, tools or distant human activity—and leave the final audio track open for the later narrator. End in this outgoing state: Make uncertainty visible rather than hiding it.
+**Video action:** Start on courtyard activity with guards, servants and visitors; hard cut to a close material or human action; hard cut toward the next scene. Keep one clear action, no presenter, no lip-sync, and environmental sound only.
 
-**Transition to S08:** Make uncertainty visible rather than hiding it.
+**Transition:** Let the movement, light, water or material from this scene motivate the next scene.
 
-## S08 — Excavating domestic life
+### S07 — Colour on stone
 
-**Duration and narration:** 10 seconds. Excavations around Angkor Wat and Ta Prohm have recovered environmental and artefactual evidence from habitation mounds, offering a view beyond kings and monuments. Narration is added later; do not generate speech or lip sync.
+**Duration:** exactly 10 seconds.
 
-**Image prompt:**
+**Image prompt focus:** imagined painted sandstone details in reds, blues and golds. Use the universal prompt and locks above; keep the reconstruction visibly interpretive and no-face.
 
-> Custom 3D documentary animation; no presenter; no talking head; no on-screen narrator; cinematic but evidence-led; physically plausible tropical light; historically grounded Khmer architecture and material culture; no photorealism; no modern objects; no fantasy Southeast Asian mash-up; no readable text or logos. Greater Angkor, northwestern Cambodia, with Angkor Wat, its moat and enclosure, Angkor Thom, Ta Prohm, canals, ponds, rice fields, tree-covered settlement mounds and tropical lowland forest. For reconstructed scenes dated 1100–1200 CE, use Khmer faces, Khmer hair and jewellery, wrapped sampot-style lower garments and period-grounded wooden, bamboo, stone and bronze materials. Keep reconstructions visually distinct from measured archaeological evidence. Scene S08: Close documentary shots of archaeologists’ gloved hands, soil layers, pottery fragments, plant remains and measuring tools; no faces required. Camera, composition and lighting should make the archaeological claim legible while keeping any reconstruction clearly interpretive.  Exclude modern clothing, modern buildings, electrical infrastructure, tourists, vehicles, logos, captions, subtitles, watermarks and readable text.
+**Narrator:** Indian-English female narrator, Pema voice, calm reflective documentary delivery.
 
-**Paired VideoExpress image-to-multishot prompt:**
+**Exact narration:** “Stone galleries glow with painted colour in imagination: reds, blues and golds now mostly lost.”
 
-> S08 — Trowel removes soil; hard cut to ceramic sherd; hard cut to flotation or botanical material in trays. Keep the camera documentary and observational, with no presenter and no generated narration. Use only natural environmental sound placeholders—wind, insects, water, tools or distant human activity—and leave the final audio track open for the later narrator. End in this outgoing state: Evidence shifts from landscape to daily activity.
+**Video action:** Start on imagined painted sandstone details in reds, blues and golds; hard cut to a close material or human action; hard cut toward the next scene. Keep one clear action, no presenter, no lip-sync, and environmental sound only.
 
-**Transition to S09:** Evidence shifts from landscape to daily activity.
+**Transition:** Let the movement, light, water or material from this scene motivate the next scene.
 
-## S09 — Rice was not the whole story
+### S08 — Building the sacred mountain
 
-**Duration and narration:** 10 seconds. Archaeobotanical work suggests that Angkorian communities used a broader food landscape than the old image of a rice-only civilisation implies. Narration is added later; do not generate speech or lip sync.
+**Duration:** exactly 10 seconds.
 
-**Image prompt:**
+**Image prompt focus:** stone carvers, ropes, measuring rods and unfinished blocks. Use the universal prompt and locks above; keep the reconstruction visibly interpretive and no-face.
 
-> Custom 3D documentary animation; no presenter; no talking head; no on-screen narrator; cinematic but evidence-led; physically plausible tropical light; historically grounded Khmer architecture and material culture; no photorealism; no modern objects; no fantasy Southeast Asian mash-up; no readable text or logos. Greater Angkor, northwestern Cambodia, with Angkor Wat, its moat and enclosure, Angkor Thom, Ta Prohm, canals, ponds, rice fields, tree-covered settlement mounds and tropical lowland forest. For reconstructed scenes dated 1100–1200 CE, use Khmer faces, Khmer hair and jewellery, wrapped sampot-style lower garments and period-grounded wooden, bamboo, stone and bronze materials. Keep reconstructions visually distinct from measured archaeological evidence. Scene S09: No-face reconstruction of gardens, palms, fish traps and market baskets beside rice plots; Khmer people shown in period clothing, faces secondary and not individually identifiable. Camera, composition and lighting should make the archaeological claim legible while keeping any reconstruction clearly interpretive.  Exclude modern clothing, modern buildings, electrical infrastructure, tourists, vehicles, logos, captions, subtitles, watermarks and readable text.
+**Narrator:** Indian-English female narrator, Pema voice, calm reflective documentary delivery.
 
-**Paired VideoExpress image-to-multishot prompt:**
+**Exact narration:** “Carvers shape sandstone nearby, while measurements and ropes guide the temple’s continuing construction.”
 
-> S09 — Water moves through a garden ditch; hard cut to baskets and fish; hard cut to rice fields under monsoon light. Keep the camera documentary and observational, with no presenter and no generated narration. Use only natural environmental sound placeholders—wind, insects, water, tools or distant human activity—and leave the final audio track open for the later narrator. End in this outgoing state: The city depended on varied foodways.
+**Video action:** Start on stone carvers, ropes, measuring rods and unfinished blocks; hard cut to a close material or human action; hard cut toward the next scene. Keep one clear action, no presenter, no lip-sync, and environmental sound only.
 
-**Transition to S10:** The city depended on varied foodways.
+**Transition:** Let the movement, light, water or material from this scene motivate the next scene.
 
-## S10 — The water network
+### S09 — Moving the temple
 
-**Duration and narration:** 10 seconds. Angkor’s urban landscape was threaded with reservoirs, canals, embankments and ponds. Water management linked temples, homes, fields and movement. Narration is added later; do not generate speech or lip sync.
+**Duration:** exactly 10 seconds.
 
-**Image prompt:**
+**Image prompt focus:** elephants, sledges, baskets and workers moving materials. Use the universal prompt and locks above; keep the reconstruction visibly interpretive and no-face.
 
-> Custom 3D documentary animation; no presenter; no talking head; no on-screen narrator; cinematic but evidence-led; physically plausible tropical light; historically grounded Khmer architecture and material culture; no photorealism; no modern objects; no fantasy Southeast Asian mash-up; no readable text or logos. Greater Angkor, northwestern Cambodia, with Angkor Wat, its moat and enclosure, Angkor Thom, Ta Prohm, canals, ponds, rice fields, tree-covered settlement mounds and tropical lowland forest. For reconstructed scenes dated 1100–1200 CE, use Khmer faces, Khmer hair and jewellery, wrapped sampot-style lower garments and period-grounded wooden, bamboo, stone and bronze materials. Keep reconstructions visually distinct from measured archaeological evidence. Scene S10: High aerial reconstruction of barays, canals, ponds and rice fields around Angkor; overlay-like terrain contours but no modern map labels. Camera, composition and lighting should make the archaeological claim legible while keeping any reconstruction clearly interpretive.  Exclude modern clothing, modern buildings, electrical infrastructure, tourists, vehicles, logos, captions, subtitles, watermarks and readable text.
+**Narrator:** Indian-English female narrator, Pema voice, calm reflective documentary delivery.
 
-**Paired VideoExpress image-to-multishot prompt:**
+**Exact narration:** “Elephants, carts and human shoulders carry stone, timber, food and water through the temple grounds.”
 
-> S10 — Camera follows a canal; hard cut to a pond beside a mound; hard cut to a broad reservoir reflecting clouds. Keep the camera documentary and observational, with no presenter and no generated narration. Use only natural environmental sound placeholders—wind, insects, water, tools or distant human activity—and leave the final audio track open for the later narrator. End in this outgoing state: Infrastructure becomes the connective tissue of the city.
+**Video action:** Start on elephants, sledges, baskets and workers moving materials; hard cut to a close material or human action; hard cut toward the next scene. Keep one clear action, no presenter, no lip-sync, and environmental sound only.
 
-**Transition to S11:** Infrastructure becomes the connective tissue of the city.
+**Transition:** Let the movement, light, water or material from this scene motivate the next scene.
 
-## S11 — Not simply a hydraulic machine
+### S10 — Homes beyond the walls
 
-**Duration and narration:** 10 seconds. The water system was not one simple master plan. Archaeological models show changing strategies, local adaptations and long periods of adjustment. Narration is added later; do not generate speech or lip sync.
+**Duration:** exactly 10 seconds.
 
-**Image prompt:**
+**Image prompt focus:** raised wooden homes, gardens and ponds beyond the enclosure. Use the universal prompt and locks above; keep the reconstruction visibly interpretive and no-face.
 
-> Custom 3D documentary animation; no presenter; no talking head; no on-screen narrator; cinematic but evidence-led; physically plausible tropical light; historically grounded Khmer architecture and material culture; no photorealism; no modern objects; no fantasy Southeast Asian mash-up; no readable text or logos. Greater Angkor, northwestern Cambodia, with Angkor Wat, its moat and enclosure, Angkor Thom, Ta Prohm, canals, ponds, rice fields, tree-covered settlement mounds and tropical lowland forest. For reconstructed scenes dated 1100–1200 CE, use Khmer faces, Khmer hair and jewellery, wrapped sampot-style lower garments and period-grounded wooden, bamboo, stone and bronze materials. Keep reconstructions visually distinct from measured archaeological evidence. Scene S11: Layered time-lapse terrain: channels change, ponds fill, embankments are repaired; avoid implying one single engineered moment. Camera, composition and lighting should make the archaeological claim legible while keeping any reconstruction clearly interpretive.  Exclude modern clothing, modern buildings, electrical infrastructure, tourists, vehicles, logos, captions, subtitles, watermarks and readable text.
+**Narrator:** Indian-English female narrator, Pema voice, calm reflective documentary delivery.
 
-**Paired VideoExpress image-to-multishot prompt:**
+**Exact narration:** “Beyond the sanctuary, wooden homes stand on platforms among gardens, palms, ponds and shade trees.”
 
-> S11 — Dry channel becomes wet; hard cut to workers repairing an embankment from behind; hard cut to an altered water route. Keep the camera documentary and observational, with no presenter and no generated narration. Use only natural environmental sound placeholders—wind, insects, water, tools or distant human activity—and leave the final audio track open for the later narrator. End in this outgoing state: Complexity replaces the old mechanical metaphor.
+**Video action:** Start on raised wooden homes, gardens and ponds beyond the enclosure; hard cut to a close material or human action; hard cut toward the next scene. Keep one clear action, no presenter, no lip-sync, and environmental sound only.
 
-**Transition to S12:** Complexity replaces the old mechanical metaphor.
+**Transition:** Let the movement, light, water or material from this scene motivate the next scene.
 
-## S12 — Angkor Wat and the civic landscape
+### S11 — Household work
 
-**Duration and narration:** 10 seconds. The temple was part of a larger urban system connected to a more densely populated core and to a low-density hinterland extending through fields, roads and settlements. Narration is added later; do not generate speech or lip sync.
+**Duration:** exactly 10 seconds.
 
-**Image prompt:**
+**Image prompt focus:** family cooking, weaving and repairing baskets. Use the universal prompt and locks above; keep the reconstruction visibly interpretive and no-face.
 
-> Custom 3D documentary animation; no presenter; no talking head; no on-screen narrator; cinematic but evidence-led; physically plausible tropical light; historically grounded Khmer architecture and material culture; no photorealism; no modern objects; no fantasy Southeast Asian mash-up; no readable text or logos. Greater Angkor, northwestern Cambodia, with Angkor Wat, its moat and enclosure, Angkor Thom, Ta Prohm, canals, ponds, rice fields, tree-covered settlement mounds and tropical lowland forest. For reconstructed scenes dated 1100–1200 CE, use Khmer faces, Khmer hair and jewellery, wrapped sampot-style lower garments and period-grounded wooden, bamboo, stone and bronze materials. Keep reconstructions visually distinct from measured archaeological evidence. Scene S12: Wide reconstruction from Angkor Wat toward Angkor Thom, with roads, tree-covered neighbourhoods, ponds and fields; temple towers remain distant landmarks. Camera, composition and lighting should make the archaeological claim legible while keeping any reconstruction clearly interpretive.  Exclude modern clothing, modern buildings, electrical infrastructure, tourists, vehicles, logos, captions, subtitles, watermarks and readable text.
+**Narrator:** Indian-English female narrator, Pema voice, calm reflective documentary delivery.
 
-**Paired VideoExpress image-to-multishot prompt:**
+**Exact narration:** “Families cook, weave, repair tools and prepare food—the ordinary work that makes ritual possible.”
 
-> S12 — Road traffic moves slowly; hard cut to a bridge; hard cut to the temple receding behind vegetation. Keep the camera documentary and observational, with no presenter and no generated narration. Use only natural environmental sound placeholders—wind, insects, water, tools or distant human activity—and leave the final audio track open for the later narrator. End in this outgoing state: The temple complex sits inside a metropolitan landscape.
+**Video action:** Start on family cooking, weaving and repairing baskets; hard cut to a close material or human action; hard cut toward the next scene. Keep one clear action, no presenter, no lip-sync, and environmental sound only.
 
-**Transition to S13:** The temple complex sits inside a metropolitan landscape.
+**Transition:** Let the movement, light, water or material from this scene motivate the next scene.
 
-## S13 — The 3000-square-kilometre region
+### S12 — Food and water
 
-**Duration and narration:** 10 seconds. Population modelling combines LiDAR, excavation data, radiocarbon dates and machine learning to estimate the development of Greater Angkor across roughly 3000 square kilometres. Narration is added later; do not generate speech or lip sync.
+**Duration:** exactly 10 seconds.
 
-**Image prompt:**
+**Image prompt focus:** farmers, fishers and carriers moving food and water. Use the universal prompt and locks above; keep the reconstruction visibly interpretive and no-face.
 
-> Custom 3D documentary animation; no presenter; no talking head; no on-screen narrator; cinematic but evidence-led; physically plausible tropical light; historically grounded Khmer architecture and material culture; no photorealism; no modern objects; no fantasy Southeast Asian mash-up; no readable text or logos. Greater Angkor, northwestern Cambodia, with Angkor Wat, its moat and enclosure, Angkor Thom, Ta Prohm, canals, ponds, rice fields, tree-covered settlement mounds and tropical lowland forest. For reconstructed scenes dated 1100–1200 CE, use Khmer faces, Khmer hair and jewellery, wrapped sampot-style lower garments and period-grounded wooden, bamboo, stone and bronze materials. Keep reconstructions visually distinct from measured archaeological evidence. Scene S13: Animated regional map with thousands of small settlement points and water features appearing across the plain; use an elegant scale bar without dense text. Camera, composition and lighting should make the archaeological claim legible while keeping any reconstruction clearly interpretive.  Exclude modern clothing, modern buildings, electrical infrastructure, tourists, vehicles, logos, captions, subtitles, watermarks and readable text.
+**Narrator:** Indian-English female narrator, Pema voice, calm reflective documentary delivery.
 
-**Paired VideoExpress image-to-multishot prompt:**
+**Exact narration:** “Farmers bring rice and vegetables; fishers return from ponds and channels woven through the settlement.”
 
-> S13 — Points accumulate; hard cut to a household mound; hard cut to a regional view glowing at dusk. Keep the camera documentary and observational, with no presenter and no generated narration. Use only natural environmental sound placeholders—wind, insects, water, tools or distant human activity—and leave the final audio track open for the later narrator. End in this outgoing state: Scale is presented as a model, not a census.
+**Video action:** Start on farmers, fishers and carriers moving food and water; hard cut to a close material or human action; hard cut toward the next scene. Keep one clear action, no presenter, no lip-sync, and environmental sound only.
 
-**Transition to S14:** Scale is presented as a model, not a census.
+**Transition:** Let the movement, light, water or material from this scene motivate the next scene.
 
-## S14 — Seven to nine hundred thousand
+### S13 — Music at dusk
 
-**Duration and narration:** 10 seconds. One Science Advances model estimates that Greater Angkor may have held approximately 700,000 to 900,000 inhabitants at its height. This is an estimate with uncertainty, not a headcount. Narration is added later; do not generate speech or lip sync.
+**Duration:** exactly 10 seconds.
 
-**Image prompt:**
+**Image prompt focus:** lamps, musicians and dancers in a courtyard. Use the universal prompt and locks above; keep the reconstruction visibly interpretive and no-face.
 
-> Custom 3D documentary animation; no presenter; no talking head; no on-screen narrator; cinematic but evidence-led; physically plausible tropical light; historically grounded Khmer architecture and material culture; no photorealism; no modern objects; no fantasy Southeast Asian mash-up; no readable text or logos. Greater Angkor, northwestern Cambodia, with Angkor Wat, its moat and enclosure, Angkor Thom, Ta Prohm, canals, ponds, rice fields, tree-covered settlement mounds and tropical lowland forest. For reconstructed scenes dated 1100–1200 CE, use Khmer faces, Khmer hair and jewellery, wrapped sampot-style lower garments and period-grounded wooden, bamboo, stone and bronze materials. Keep reconstructions visually distinct from measured archaeological evidence. Scene S14: Responsible visualisation: population represented by distributed lights across the landscape, with a soft uncertainty band rather than a precise crowd shot. Camera, composition and lighting should make the archaeological claim legible while keeping any reconstruction clearly interpretive.  Exclude modern clothing, modern buildings, electrical infrastructure, tourists, vehicles, logos, captions, subtitles, watermarks and readable text.
+**Narrator:** Indian-English female narrator, Pema voice, calm reflective documentary delivery.
 
-**Paired VideoExpress image-to-multishot prompt:**
+**Exact narration:** “At dusk, dancers and musicians perform in a courtyard, while worshippers gather around lamps.”
 
-> S14 — Lights appear in clusters; hard cut to a quiet household; hard cut to the full basin at night. Keep the camera documentary and observational, with no presenter and no generated narration. Use only natural environmental sound placeholders—wind, insects, water, tools or distant human activity—and leave the final audio track open for the later narrator. End in this outgoing state: The number is made legible without false precision.
+**Video action:** Start on lamps, musicians and dancers in a courtyard; hard cut to a close material or human action; hard cut toward the next scene. Keep one clear action, no presenter, no lip-sync, and environmental sound only.
 
-**Transition to S15:** The number is made legible without false precision.
+**Transition:** Let the movement, light, water or material from this scene motivate the next scene.
 
-## S15 — A low-density metropolis
+### S14 — Reading the reliefs
 
-**Duration and narration:** 10 seconds. Angkor’s urbanism did not resemble a compact stone city. Houses, fields, ponds and sacred structures were spread across a managed, garden-like landscape. Narration is added later; do not generate speech or lip sync.
+**Duration:** exactly 10 seconds.
 
-**Image prompt:**
+**Image prompt focus:** macro relief details intercut with anonymous daily activity. Use the universal prompt and locks above; keep the reconstruction visibly interpretive and no-face.
 
-> Custom 3D documentary animation; no presenter; no talking head; no on-screen narrator; cinematic but evidence-led; physically plausible tropical light; historically grounded Khmer architecture and material culture; no photorealism; no modern objects; no fantasy Southeast Asian mash-up; no readable text or logos. Greater Angkor, northwestern Cambodia, with Angkor Wat, its moat and enclosure, Angkor Thom, Ta Prohm, canals, ponds, rice fields, tree-covered settlement mounds and tropical lowland forest. For reconstructed scenes dated 1100–1200 CE, use Khmer faces, Khmer hair and jewellery, wrapped sampot-style lower garments and period-grounded wooden, bamboo, stone and bronze materials. Keep reconstructions visually distinct from measured archaeological evidence. Scene S15: Slow aerial over tree canopy, compounds, rice plots and waterways, with human scale suggested by tiny moving figures; no modern roads or power lines. Camera, composition and lighting should make the archaeological claim legible while keeping any reconstruction clearly interpretive.  Exclude modern clothing, modern buildings, electrical infrastructure, tourists, vehicles, logos, captions, subtitles, watermarks and readable text.
+**Narrator:** Indian-English female narrator, Pema voice, calm reflective documentary delivery.
 
-**Paired VideoExpress image-to-multishot prompt:**
+**Exact narration:** “Bas-reliefs show gods, kings and ceremonies, but they do not record every ordinary Angkorian life.”
 
-> S15 — Sun passes over canopy; hard cut to a footpath; hard cut to a temple enclosure surrounded by green. Keep the camera documentary and observational, with no presenter and no generated narration. Use only natural environmental sound placeholders—wind, insects, water, tools or distant human activity—and leave the final audio track open for the later narrator. End in this outgoing state: The city’s openness was part of its form.
+**Video action:** Start on macro relief details intercut with anonymous daily activity; hard cut to a close material or human action; hard cut toward the next scene. Keep one clear action, no presenter, no lip-sync, and environmental sound only.
 
-**Transition to S16:** The city’s openness was part of its form.
+**Transition:** Let the movement, light, water or material from this scene motivate the next scene.
 
-## S16 — Angkor Wat’s 12th-century setting
+### S15 — Reconstruction with humility
 
-**Duration and narration:** 10 seconds. Angkor Wat was built under Suryavarman II in the early 12th century and dedicated to Vishnu. Its construction belonged to a living urban world, not an empty wilderness. Narration is added later; do not generate speech or lip sync.
+**Duration:** exactly 10 seconds.
 
-**Image prompt:**
+**Image prompt focus:** translucent reconstruction over present ruins. Use the universal prompt and locks above; keep the reconstruction visibly interpretive and no-face.
 
-> Custom 3D documentary animation; no presenter; no talking head; no on-screen narrator; cinematic but evidence-led; physically plausible tropical light; historically grounded Khmer architecture and material culture; no photorealism; no modern objects; no fantasy Southeast Asian mash-up; no readable text or logos. Greater Angkor, northwestern Cambodia, with Angkor Wat, its moat and enclosure, Angkor Thom, Ta Prohm, canals, ponds, rice fields, tree-covered settlement mounds and tropical lowland forest. For reconstructed scenes dated 1100–1200 CE, use Khmer faces, Khmer hair and jewellery, wrapped sampot-style lower garments and period-grounded wooden, bamboo, stone and bronze materials. Keep reconstructions visually distinct from measured archaeological evidence. Scene S16: Historically grounded reconstruction of 12th-century Khmer builders and ritual activity around a partially completed temple; Khmer faces, hair, jewellery and sampot-style clothing informed by Angkorian reliefs, no modern fabric or tools. Camera, composition and lighting should make the archaeological claim legible while keeping any reconstruction clearly interpretive. If people appear, use KHMER-1100 and keep faces secondary to the action.  Exclude modern clothing, modern buildings, electrical infrastructure, tourists, vehicles, logos, captions, subtitles, watermarks and readable text.
+**Narrator:** Indian-English female narrator, Pema voice, calm reflective documentary delivery.
 
-**Paired VideoExpress image-to-multishot prompt:**
+**Exact narration:** “So this scene is informed imagination: Khmer faces, clothing and gestures reconstructed with humility.”
 
-> S16 — Stone blocks move on rollers; hard cut to carved surfaces; hard cut to the temple rising above a populated enclosure. Keep the camera documentary and observational, with no presenter and no generated narration. Use only natural environmental sound placeholders—wind, insects, water, tools or distant human activity—and leave the final audio track open for the later narrator. End in this outgoing state: Separate documented patronage from imaginative scene reconstruction.
+**Video action:** Start on translucent reconstruction over present ruins; hard cut to a close material or human action; hard cut toward the next scene. Keep one clear action, no presenter, no lip-sync, and environmental sound only.
 
-**Transition to S17:** Separate documented patronage from imaginative scene reconstruction.
+**Transition:** Let the movement, light, water or material from this scene motivate the next scene.
 
-## S17 — What the bas-reliefs can and cannot tell us
+### S16 — The upper sanctuary
 
-**Duration and narration:** 10 seconds. Angkorian reliefs preserve clues about costume, vehicles, weapons and social display, but they are not photographs of ordinary life. Reconstructions must use them carefully. Narration is added later; do not generate speech or lip sync.
+**Duration:** exactly 10 seconds.
 
-**Image prompt:**
+**Image prompt focus:** priests and worshippers ascending toward Vishnu. Use the universal prompt and locks above; keep the reconstruction visibly interpretive and no-face.
 
-> Custom 3D documentary animation; no presenter; no talking head; no on-screen narrator; cinematic but evidence-led; physically plausible tropical light; historically grounded Khmer architecture and material culture; no photorealism; no modern objects; no fantasy Southeast Asian mash-up; no readable text or logos. Greater Angkor, northwestern Cambodia, with Angkor Wat, its moat and enclosure, Angkor Thom, Ta Prohm, canals, ponds, rice fields, tree-covered settlement mounds and tropical lowland forest. For reconstructed scenes dated 1100–1200 CE, use Khmer faces, Khmer hair and jewellery, wrapped sampot-style lower garments and period-grounded wooden, bamboo, stone and bronze materials. Keep reconstructions visually distinct from measured archaeological evidence. Scene S17: Macro shots of Angkor Wat relief details, transitioning to non-literal silhouettes of people, carts and processions; avoid copying a single relief exactly. Camera, composition and lighting should make the archaeological claim legible while keeping any reconstruction clearly interpretive. If people appear, use KHMER-1100 and keep faces secondary to the action.  Exclude modern clothing, modern buildings, electrical infrastructure, tourists, vehicles, logos, captions, subtitles, watermarks and readable text.
+**Narrator:** Indian-English female narrator, Pema voice, calm reflective documentary delivery.
 
-**Paired VideoExpress image-to-multishot prompt:**
+**Exact narration:** “At the central sanctuary, priests climb toward Vishnu’s image as sunlight enters the upper gallery.”
 
-> S17 — Light rakes across stone; hard cut to a relief hand; hard cut to an original composite reconstruction. Keep the camera documentary and observational, with no presenter and no generated narration. Use only natural environmental sound placeholders—wind, insects, water, tools or distant human activity—and leave the final audio track open for the later narrator. End in this outgoing state: Visual evidence is valuable but selective.
+**Video action:** Start on priests and worshippers ascending toward Vishnu; hard cut to a close material or human action; hard cut toward the next scene. Keep one clear action, no presenter, no lip-sync, and environmental sound only.
 
-**Transition to S18:** Visual evidence is valuable but selective.
+**Transition:** Let the movement, light, water or material from this scene motivate the next scene.
 
-## S18 — Khmer clothing, reconstructed cautiously
+### S17 — A machine for devotion
 
-**Duration and narration:** 10 seconds. For imagined scenes between 1100 and 1200, use Khmer faces and period-grounded clothing: wrapped lower garments, jewellery and practical materials, varied by status and activity. Narration is added later; do not generate speech or lip sync.
+**Duration:** exactly 10 seconds.
 
-**Image prompt:**
+**Image prompt focus:** stairs, thresholds and repeated ritual movement. Use the universal prompt and locks above; keep the reconstruction visibly interpretive and no-face.
 
-> Custom 3D documentary animation; no presenter; no talking head; no on-screen narrator; cinematic but evidence-led; physically plausible tropical light; historically grounded Khmer architecture and material culture; no photorealism; no modern objects; no fantasy Southeast Asian mash-up; no readable text or logos. Greater Angkor, northwestern Cambodia, with Angkor Wat, its moat and enclosure, Angkor Thom, Ta Prohm, canals, ponds, rice fields, tree-covered settlement mounds and tropical lowland forest. For reconstructed scenes dated 1100–1200 CE, use Khmer faces, Khmer hair and jewellery, wrapped sampot-style lower garments and period-grounded wooden, bamboo, stone and bronze materials. Keep reconstructions visually distinct from measured archaeological evidence. Scene S18: No-face-first costume table brought to life: workers, farmers, ritual specialists and officials shown from multiple angles, clothing consistent and not fantasy-Indian or modern Southeast Asian. Camera, composition and lighting should make the archaeological claim legible while keeping any reconstruction clearly interpretive. If people appear, use KHMER-1100 and keep faces secondary to the action.  Exclude modern clothing, modern buildings, electrical infrastructure, tourists, vehicles, logos, captions, subtitles, watermarks and readable text.
+**Narrator:** Indian-English female narrator, Pema voice, calm reflective documentary delivery.
 
-**Paired VideoExpress image-to-multishot prompt:**
+**Exact narration:** “The temple is both monument and machine for movement—stairs, courtyards, thresholds and repeated acts of devotion.”
 
-> S18 — Fabric folds move; hard cut to bare feet on packed earth; hard cut to a worker carrying a basket. Keep the camera documentary and observational, with no presenter and no generated narration. Use only natural environmental sound placeholders—wind, insects, water, tools or distant human activity—and leave the final audio track open for the later narrator. End in this outgoing state: Clothing communicates role without turning people into stereotypes.
+**Video action:** Start on stairs, thresholds and repeated ritual movement; hard cut to a close material or human action; hard cut toward the next scene. Keep one clear action, no presenter, no lip-sync, and environmental sound only.
 
-**Transition to S19:** Clothing communicates role without turning people into stereotypes.
+**Transition:** Let the movement, light, water or material from this scene motivate the next scene.
 
-## S19 — A temple enclosure with residents
+### S18 — Sacred water
 
-**Duration and narration:** 10 seconds. Research inside the enclosure points to habitation and activity areas, including mound patterns and later excavation evidence. The enclosure was not only a symbolic diagram. Narration is added later; do not generate speech or lip sync.
+**Duration:** exactly 10 seconds.
 
-**Image prompt:**
+**Image prompt focus:** towers reflected in water and lotus ponds. Use the universal prompt and locks above; keep the reconstruction visibly interpretive and no-face.
 
-> Custom 3D documentary animation; no presenter; no talking head; no on-screen narrator; cinematic but evidence-led; physically plausible tropical light; historically grounded Khmer architecture and material culture; no photorealism; no modern objects; no fantasy Southeast Asian mash-up; no readable text or logos. Greater Angkor, northwestern Cambodia, with Angkor Wat, its moat and enclosure, Angkor Thom, Ta Prohm, canals, ponds, rice fields, tree-covered settlement mounds and tropical lowland forest. For reconstructed scenes dated 1100–1200 CE, use Khmer faces, Khmer hair and jewellery, wrapped sampot-style lower garments and period-grounded wooden, bamboo, stone and bronze materials. Keep reconstructions visually distinct from measured archaeological evidence. Scene S19: Dusk reconstruction of scattered wooden homes and work areas between tree lines, with Angkor Wat towers beyond; figures are small, natural and non-heroic. Camera, composition and lighting should make the archaeological claim legible while keeping any reconstruction clearly interpretive. If people appear, use KHMER-1100 and keep faces secondary to the action.  Exclude modern clothing, modern buildings, electrical infrastructure, tourists, vehicles, logos, captions, subtitles, watermarks and readable text.
+**Narrator:** Indian-English female narrator, Pema voice, calm reflective documentary delivery.
 
-**Paired VideoExpress image-to-multishot prompt:**
+**Exact narration:** “Water reflects the towers, linking the sacred mountain idea to the engineered landscape around it.”
 
-> S19 — Cooking smoke rises; hard cut to a pond edge; hard cut to a quiet path toward the gallery. Keep the camera documentary and observational, with no presenter and no generated narration. Use only natural environmental sound placeholders—wind, insects, water, tools or distant human activity—and leave the final audio track open for the later narrator. End in this outgoing state: Daily life returns to the temple’s immediate surroundings.
+**Video action:** Start on towers reflected in water and lotus ponds; hard cut to a close material or human action; hard cut toward the next scene. Keep one clear action, no presenter, no lip-sync, and environmental sound only.
 
-**Transition to S20:** Daily life returns to the temple’s immediate surroundings.
+**Transition:** Let the movement, light, water or material from this scene motivate the next scene.
 
-## S20 — Ta Prohm and the people who sustained it
+### S19 — The hidden landscape
 
-**Duration and narration:** 10 seconds. Inscriptions associated with Ta Prohm record a large institutional network, while archaeology tests how residence and activity were distributed around the temple. Narration is added later; do not generate speech or lip sync.
+**Duration:** exactly 10 seconds.
 
-**Image prompt:**
+**Image prompt focus:** LiDAR terrain lines emerging from forest. Use the universal prompt and locks above; keep the reconstruction visibly interpretive and no-face.
 
-> Custom 3D documentary animation; no presenter; no talking head; no on-screen narrator; cinematic but evidence-led; physically plausible tropical light; historically grounded Khmer architecture and material culture; no photorealism; no modern objects; no fantasy Southeast Asian mash-up; no readable text or logos. Greater Angkor, northwestern Cambodia, with Angkor Wat, its moat and enclosure, Angkor Thom, Ta Prohm, canals, ponds, rice fields, tree-covered settlement mounds and tropical lowland forest. For reconstructed scenes dated 1100–1200 CE, use Khmer faces, Khmer hair and jewellery, wrapped sampot-style lower garments and period-grounded wooden, bamboo, stone and bronze materials. Keep reconstructions visually distinct from measured archaeological evidence. Scene S20: No-face visual sequence of food preparation, storage, craft work and movement near Ta Prohm’s laterite and sandstone spaces; distinguish the reconstruction from the surviving ruins. Camera, composition and lighting should make the archaeological claim legible while keeping any reconstruction clearly interpretive. If people appear, use KHMER-1100 and keep faces secondary to the action.  Exclude modern clothing, modern buildings, electrical infrastructure, tourists, vehicles, logos, captions, subtitles, watermarks and readable text.
+**Narrator:** Indian-English female narrator, Pema voice, calm reflective documentary delivery.
 
-**Paired VideoExpress image-to-multishot prompt:**
+**Exact narration:** “LiDAR later revealed that this landscape extended far beyond the visible stone, across hidden roads and mounds.”
 
-> S20 — Hands sort grain; hard cut to a tool; hard cut to roots crossing masonry. Keep the camera documentary and observational, with no presenter and no generated narration. Use only natural environmental sound placeholders—wind, insects, water, tools or distant human activity—and leave the final audio track open for the later narrator. End in this outgoing state: Monuments required people, supplies and organisation.
+**Video action:** Start on LiDAR terrain lines emerging from forest; hard cut to a close material or human action; hard cut toward the next scene. Keep one clear action, no presenter, no lip-sync, and environmental sound only.
 
-**Transition to S21:** Monuments required people, supplies and organisation.
+**Transition:** Let the movement, light, water or material from this scene motivate the next scene.
 
-## S21 — The fragmentary Buddha
+### S20 — Homes beside holiness
 
-**Duration and narration:** 10 seconds. In 2024 and 2025, APSARA and partner teams reported new finds at Ta Prohm, including fragments and a statue torso that matched pieces preserved from earlier excavations. Narration is added later; do not generate speech or lip sync.
+**Duration:** exactly 10 seconds.
 
-**Image prompt:**
+**Image prompt focus:** archaeological mounds and cautious domestic reconstruction. Use the universal prompt and locks above; keep the reconstruction visibly interpretive and no-face.
 
-> Custom 3D documentary animation; no presenter; no talking head; no on-screen narrator; cinematic but evidence-led; physically plausible tropical light; historically grounded Khmer architecture and material culture; no photorealism; no modern objects; no fantasy Southeast Asian mash-up; no readable text or logos. Greater Angkor, northwestern Cambodia, with Angkor Wat, its moat and enclosure, Angkor Thom, Ta Prohm, canals, ponds, rice fields, tree-covered settlement mounds and tropical lowland forest. For reconstructed scenes dated 1100–1200 CE, use Khmer faces, Khmer hair and jewellery, wrapped sampot-style lower garments and period-grounded wooden, bamboo, stone and bronze materials. Keep reconstructions visually distinct from measured archaeological evidence. Scene S21: Documentary excavation reconstruction based on reported finds: careful lifting of sandstone fragments, inventory tags kept unreadable, then a neutral digital assembly without claiming every piece is certain. Camera, composition and lighting should make the archaeological claim legible while keeping any reconstruction clearly interpretive. If people appear, use KHMER-1100 and keep faces secondary to the action.  Exclude modern clothing, modern buildings, electrical infrastructure, tourists, vehicles, logos, captions, subtitles, watermarks and readable text.
+**Narrator:** Indian-English female narrator, Pema voice, calm reflective documentary delivery.
 
-**Paired VideoExpress image-to-multishot prompt:**
+**Exact narration:** “Archaeologists found that habitation patterns existed even inside Angkor Wat’s enclosure, close to sacred space.”
 
-> S21 — Brush clears soil; hard cut to a fragment; hard cut to a respectful partial statue reconstruction. Keep the camera documentary and observational, with no presenter and no generated narration. Use only natural environmental sound placeholders—wind, insects, water, tools or distant human activity—and leave the final audio track open for the later narrator. End in this outgoing state: New archaeology can reconnect broken histories.
+**Video action:** Start on archaeological mounds and cautious domestic reconstruction; hard cut to a close material or human action; hard cut toward the next scene. Keep one clear action, no presenter, no lip-sync, and environmental sound only.
 
-**Transition to S22:** New archaeology can reconnect broken histories.
+**Transition:** Let the movement, light, water or material from this scene motivate the next scene.
 
-## S22 — The guardians at Angkor Thom
+### S21 — Ta Prohm’s daily life
 
-**Duration and narration:** 10 seconds. In 2024, archaeologists reported a group of sandstone guardian statues near the north gate of Angkor Thom. Finds like these expand knowledge of how entrances were built, decorated and used. Narration is added later; do not generate speech or lip sync.
+**Duration:** exactly 10 seconds.
 
-**Image prompt:**
+**Image prompt focus:** Ta Prohm stores, kitchens and workers beneath trees. Use the universal prompt and locks above; keep the reconstruction visibly interpretive and no-face.
 
-> Custom 3D documentary animation; no presenter; no talking head; no on-screen narrator; cinematic but evidence-led; physically plausible tropical light; historically grounded Khmer architecture and material culture; no photorealism; no modern objects; no fantasy Southeast Asian mash-up; no readable text or logos. Greater Angkor, northwestern Cambodia, with Angkor Wat, its moat and enclosure, Angkor Thom, Ta Prohm, canals, ponds, rice fields, tree-covered settlement mounds and tropical lowland forest. For reconstructed scenes dated 1100–1200 CE, use Khmer faces, Khmer hair and jewellery, wrapped sampot-style lower garments and period-grounded wooden, bamboo, stone and bronze materials. Keep reconstructions visually distinct from measured archaeological evidence. Scene S22: Reconstruction of the north gate zone with guardian statues being positioned, then a present-day archaeological team documenting the discovery without identifiable faces. Camera, composition and lighting should make the archaeological claim legible while keeping any reconstruction clearly interpretive. If people appear, use KHMER-1100 and keep faces secondary to the action.  Exclude modern clothing, modern buildings, electrical infrastructure, tourists, vehicles, logos, captions, subtitles, watermarks and readable text.
+**Narrator:** Indian-English female narrator, Pema voice, calm reflective documentary delivery.
 
-**Paired VideoExpress image-to-multishot prompt:**
+**Exact narration:** “At Ta Prohm, food, storage, craft and labour sustained the temple and its communities every day.”
 
-> S22 — Stone is hauled; hard cut to guardian feet; hard cut to excavation trenches and recovered fragments. Keep the camera documentary and observational, with no presenter and no generated narration. Use only natural environmental sound placeholders—wind, insects, water, tools or distant human activity—and leave the final audio track open for the later narrator. End in this outgoing state: A gate becomes both architecture and evidence.
+**Video action:** Start on Ta Prohm stores, kitchens and workers beneath trees; hard cut to a close material or human action; hard cut toward the next scene. Keep one clear action, no presenter, no lip-sync, and environmental sound only.
 
-**Transition to S23:** A gate becomes both architecture and evidence.
+**Transition:** Let the movement, light, water or material from this scene motivate the next scene.
 
-## S23 — Metal, craft and production
+### S22 — The Buddha fragments
 
-**Duration and narration:** 10 seconds. Recent reporting on research into Angkorian metallurgy highlights production remains and the movement of copper, tin, gold and other materials across the region. Narration is added later; do not generate speech or lip sync.
+**Duration:** exactly 10 seconds.
 
-**Image prompt:**
+**Image prompt focus:** hands matching sandstone torso, hand and foot fragments. Use the universal prompt and locks above; keep the reconstruction visibly interpretive and no-face.
 
-> Custom 3D documentary animation; no presenter; no talking head; no on-screen narrator; cinematic but evidence-led; physically plausible tropical light; historically grounded Khmer architecture and material culture; no photorealism; no modern objects; no fantasy Southeast Asian mash-up; no readable text or logos. Greater Angkor, northwestern Cambodia, with Angkor Wat, its moat and enclosure, Angkor Thom, Ta Prohm, canals, ponds, rice fields, tree-covered settlement mounds and tropical lowland forest. For reconstructed scenes dated 1100–1200 CE, use Khmer faces, Khmer hair and jewellery, wrapped sampot-style lower garments and period-grounded wooden, bamboo, stone and bronze materials. Keep reconstructions visually distinct from measured archaeological evidence. Scene S23: No-face reconstruction of a 12th-century workshop: furnaces, moulds, tongs, sparks kept safe and stylised, Khmer workers in period clothing; no fantasy machinery. Camera, composition and lighting should make the archaeological claim legible while keeping any reconstruction clearly interpretive. If people appear, use KHMER-1100 and keep faces secondary to the action.  Exclude modern clothing, modern buildings, electrical infrastructure, tourists, vehicles, logos, captions, subtitles, watermarks and readable text.
+**Narrator:** Indian-English female narrator, Pema voice, calm reflective documentary delivery.
 
-**Paired VideoExpress image-to-multishot prompt:**
+**Exact narration:** “Recent excavation there matched fragments of a Buddha statue, showing how broken pieces can reconnect history.”
 
-> S23 — Bellows move; hard cut to glowing metal; hard cut to cooled tools and slag. Keep the camera documentary and observational, with no presenter and no generated narration. Use only natural environmental sound placeholders—wind, insects, water, tools or distant human activity—and leave the final audio track open for the later narrator. End in this outgoing state: The city’s scale depended on specialised work.
+**Video action:** Start on hands matching sandstone torso, hand and foot fragments; hard cut to a close material or human action; hard cut toward the next scene. Keep one clear action, no presenter, no lip-sync, and environmental sound only.
 
-**Transition to S24:** The city’s scale depended on specialised work.
+**Transition:** Let the movement, light, water or material from this scene motivate the next scene.
 
-## S24 — A settlement of many occupations
+### S23 — Guardians at Angkor Thom
 
-**Duration and narration:** 10 seconds. The evidence points to farmers, builders, ritual specialists, craft workers, administrators and families—not one undifferentiated crowd. Narration is added later; do not generate speech or lip sync.
+**Duration:** exactly 10 seconds.
 
-**Image prompt:**
+**Image prompt focus:** guardian statues, trench and measured recording. Use the universal prompt and locks above; keep the reconstruction visibly interpretive and no-face.
 
-> Custom 3D documentary animation; no presenter; no talking head; no on-screen narrator; cinematic but evidence-led; physically plausible tropical light; historically grounded Khmer architecture and material culture; no photorealism; no modern objects; no fantasy Southeast Asian mash-up; no readable text or logos. Greater Angkor, northwestern Cambodia, with Angkor Wat, its moat and enclosure, Angkor Thom, Ta Prohm, canals, ponds, rice fields, tree-covered settlement mounds and tropical lowland forest. For reconstructed scenes dated 1100–1200 CE, use Khmer faces, Khmer hair and jewellery, wrapped sampot-style lower garments and period-grounded wooden, bamboo, stone and bronze materials. Keep reconstructions visually distinct from measured archaeological evidence. Scene S24: Montage of hands and partial bodies: planting, carving, carrying, writing on palm-leaf-like material without readable text, preparing food and repairing a house. Camera, composition and lighting should make the archaeological claim legible while keeping any reconstruction clearly interpretive. If people appear, use KHMER-1100 and keep faces secondary to the action.  Exclude modern clothing, modern buildings, electrical infrastructure, tourists, vehicles, logos, captions, subtitles, watermarks and readable text.
+**Narrator:** Indian-English female narrator, Pema voice, calm reflective documentary delivery.
 
-**Paired VideoExpress image-to-multishot prompt:**
+**Exact narration:** “Near Angkor Thom, newly reported guardian statues remind us that famous monuments still hold surprises.”
 
-> S24 — Each action cuts on movement; hard cut from chisel to hoe; hard cut from basket to water jar. Keep the camera documentary and observational, with no presenter and no generated narration. Use only natural environmental sound placeholders—wind, insects, water, tools or distant human activity—and leave the final audio track open for the later narrator. End in this outgoing state: Human variety grounds the numbers.
+**Video action:** Start on guardian statues, trench and measured recording; hard cut to a close material or human action; hard cut toward the next scene. Keep one clear action, no presenter, no lip-sync, and environmental sound only.
 
-**Transition to S25:** Human variety grounds the numbers.
+**Transition:** Let the movement, light, water or material from this scene motivate the next scene.
 
-## S25 — Climate and infrastructure under pressure
+### S24 — The craft economy
 
-**Duration and narration:** 10 seconds. The same systems that enabled Angkor’s growth could become vulnerable when rainfall patterns shifted and infrastructure required constant maintenance. Narration is added later; do not generate speech or lip sync.
+**Duration:** exactly 10 seconds.
 
-**Image prompt:**
+**Image prompt focus:** metal workshop with furnace, bronze and clay moulds. Use the universal prompt and locks above; keep the reconstruction visibly interpretive and no-face.
 
-> Custom 3D documentary animation; no presenter; no talking head; no on-screen narrator; cinematic but evidence-led; physically plausible tropical light; historically grounded Khmer architecture and material culture; no photorealism; no modern objects; no fantasy Southeast Asian mash-up; no readable text or logos. Greater Angkor, northwestern Cambodia, with Angkor Wat, its moat and enclosure, Angkor Thom, Ta Prohm, canals, ponds, rice fields, tree-covered settlement mounds and tropical lowland forest. For reconstructed scenes dated 1100–1200 CE, use Khmer faces, Khmer hair and jewellery, wrapped sampot-style lower garments and period-grounded wooden, bamboo, stone and bronze materials. Keep reconstructions visually distinct from measured archaeological evidence. Scene S25: Environmental reconstruction: intense monsoon, dry channel, cracked embankment and repaired canal; no disaster spectacle or unsupported single-cause collapse. Camera, composition and lighting should make the archaeological claim legible while keeping any reconstruction clearly interpretive.  Exclude modern clothing, modern buildings, electrical infrastructure, tourists, vehicles, logos, captions, subtitles, watermarks and readable text.
+**Narrator:** Indian-English female narrator, Pema voice, calm reflective documentary delivery.
 
-**Paired VideoExpress image-to-multishot prompt:**
+**Exact narration:** “Metalworkers, potters, carpenters and stoneworkers supplied an urban world whose houses rarely survived.”
 
-> S25 — Rain lashes a reservoir; hard cut to low water; hard cut to workers rebuilding an embankment. Keep the camera documentary and observational, with no presenter and no generated narration. Use only natural environmental sound placeholders—wind, insects, water, tools or distant human activity—and leave the final audio track open for the later narrator. End in this outgoing state: Stress is shown as cumulative and uneven.
+**Video action:** Start on metal workshop with furnace, bronze and clay moulds; hard cut to a close material or human action; hard cut toward the next scene. Keep one clear action, no presenter, no lip-sync, and environmental sound only.
 
-**Transition to S26:** Stress is shown as cumulative and uneven.
+**Transition:** Let the movement, light, water or material from this scene motivate the next scene.
 
-## S26 — Collapse is not a single day
+### S25 — People inside the model
 
-**Duration and narration:** 10 seconds. Archaeology and chronology support a more gradual, uneven transformation than a simple abandonment story. Some places changed use, while Angkor Wat retained importance. Narration is added later; do not generate speech or lip sync.
+**Duration:** exactly 10 seconds.
 
-**Image prompt:**
+**Image prompt focus:** wide low-density settlement montage. Use the universal prompt and locks above; keep the reconstruction visibly interpretive and no-face.
 
-> Custom 3D documentary animation; no presenter; no talking head; no on-screen narrator; cinematic but evidence-led; physically plausible tropical light; historically grounded Khmer architecture and material culture; no photorealism; no modern objects; no fantasy Southeast Asian mash-up; no readable text or logos. Greater Angkor, northwestern Cambodia, with Angkor Wat, its moat and enclosure, Angkor Thom, Ta Prohm, canals, ponds, rice fields, tree-covered settlement mounds and tropical lowland forest. For reconstructed scenes dated 1100–1200 CE, use Khmer faces, Khmer hair and jewellery, wrapped sampot-style lower garments and period-grounded wooden, bamboo, stone and bronze materials. Keep reconstructions visually distinct from measured archaeological evidence. Scene S26: Time-lapse through the temple landscape: activity thins in one zone while another remains in use; no empty-city cliché. Camera, composition and lighting should make the archaeological claim legible while keeping any reconstruction clearly interpretive.  Exclude modern clothing, modern buildings, electrical infrastructure, tourists, vehicles, logos, captions, subtitles, watermarks and readable text.
+**Narrator:** Indian-English female narrator, Pema voice, calm reflective documentary delivery.
 
-**Paired VideoExpress image-to-multishot prompt:**
+**Exact narration:** “Models estimate a vast, dispersed Greater Angkor—but numbers matter only when we imagine the people within them.”
 
-> S26 — A path loses traffic; hard cut to a lit shrine; hard cut to a household mound reused later. Keep the camera documentary and observational, with no presenter and no generated narration. Use only natural environmental sound placeholders—wind, insects, water, tools or distant human activity—and leave the final audio track open for the later narrator. End in this outgoing state: The city changes rather than simply vanishing.
+**Video action:** Start on wide low-density settlement montage; hard cut to a close material or human action; hard cut toward the next scene. Keep one clear action, no presenter, no lip-sync, and environmental sound only.
 
-**Transition to S27:** The city changes rather than simply vanishing.
+**Transition:** Let the movement, light, water or material from this scene motivate the next scene.
 
-## S27 — Temple occupation after political change
+### S26 — Water under pressure
 
-**Duration and narration:** 10 seconds. Research at Angkor Wat indicates continued ideological importance and residential use after political power shifted south, including later reoccupation of parts of the enclosure. Narration is added later; do not generate speech or lip sync.
+**Duration:** exactly 10 seconds.
 
-**Image prompt:**
+**Image prompt focus:** monsoon rain, reservoir and repaired embankment. Use the universal prompt and locks above; keep the reconstruction visibly interpretive and no-face.
 
-> Custom 3D documentary animation; no presenter; no talking head; no on-screen narrator; cinematic but evidence-led; physically plausible tropical light; historically grounded Khmer architecture and material culture; no photorealism; no modern objects; no fantasy Southeast Asian mash-up; no readable text or logos. Greater Angkor, northwestern Cambodia, with Angkor Wat, its moat and enclosure, Angkor Thom, Ta Prohm, canals, ponds, rice fields, tree-covered settlement mounds and tropical lowland forest. For reconstructed scenes dated 1100–1200 CE, use Khmer faces, Khmer hair and jewellery, wrapped sampot-style lower garments and period-grounded wooden, bamboo, stone and bronze materials. Keep reconstructions visually distinct from measured archaeological evidence. Scene S27: Layered reconstruction from 12th-century Hindu ritual setting to later Buddhist use, expressed through architecture and objects rather than a single dramatic conversion scene. Camera, composition and lighting should make the archaeological claim legible while keeping any reconstruction clearly interpretive.  Exclude modern clothing, modern buildings, electrical infrastructure, tourists, vehicles, logos, captions, subtitles, watermarks and readable text.
+**Narrator:** Indian-English female narrator, Pema voice, calm reflective documentary delivery.
 
-**Paired VideoExpress image-to-multishot prompt:**
+**Exact narration:** “Monsoon rain fills reservoirs; dry months test channels, embankments and the labour required to maintain them.”
 
-> S27 — Incense smoke changes direction; hard cut to a reused space; hard cut to the temple reflected in water. Keep the camera documentary and observational, with no presenter and no generated narration. Use only natural environmental sound placeholders—wind, insects, water, tools or distant human activity—and leave the final audio track open for the later narrator. End in this outgoing state: Religious and residential histories overlap.
+**Video action:** Start on monsoon rain, reservoir and repaired embankment; hard cut to a close material or human action; hard cut toward the next scene. Keep one clear action, no presenter, no lip-sync, and environmental sound only.
 
-**Transition to S28:** Religious and residential histories overlap.
+**Transition:** Let the movement, light, water or material from this scene motivate the next scene.
 
-## S28 — What the map still cannot answer
+### S27 — Gradual transformation
 
-**Duration and narration:** 10 seconds. LiDAR can reveal shapes, but not automatically identify every house, street, date or person. Excavation, dating, environmental study and comparison are still required. Narration is added later; do not generate speech or lip sync.
+**Duration:** exactly 10 seconds.
 
-**Image prompt:**
+**Image prompt focus:** activity thinning in one area while shrines continue. Use the universal prompt and locks above; keep the reconstruction visibly interpretive and no-face.
 
-> Custom 3D documentary animation; no presenter; no talking head; no on-screen narrator; cinematic but evidence-led; physically plausible tropical light; historically grounded Khmer architecture and material culture; no photorealism; no modern objects; no fantasy Southeast Asian mash-up; no readable text or logos. Greater Angkor, northwestern Cambodia, with Angkor Wat, its moat and enclosure, Angkor Thom, Ta Prohm, canals, ponds, rice fields, tree-covered settlement mounds and tropical lowland forest. For reconstructed scenes dated 1100–1200 CE, use Khmer faces, Khmer hair and jewellery, wrapped sampot-style lower garments and period-grounded wooden, bamboo, stone and bronze materials. Keep reconstructions visually distinct from measured archaeological evidence. Scene S28: Researchers compare terrain model, trench, ceramics, radiocarbon sample and archival drawing on a table; faces cropped or turned away. Camera, composition and lighting should make the archaeological claim legible while keeping any reconstruction clearly interpretive.  Exclude modern clothing, modern buildings, electrical infrastructure, tourists, vehicles, logos, captions, subtitles, watermarks and readable text.
+**Narrator:** Indian-English female narrator, Pema voice, calm reflective documentary delivery.
 
-**Paired VideoExpress image-to-multishot prompt:**
+**Exact narration:** “Angkor’s transformation was gradual, uneven and complex—not a single day when a city simply vanished.”
 
-> S28 — Pointer moves across a map; hard cut to a sample bag; hard cut to a trench profile. Keep the camera documentary and observational, with no presenter and no generated narration. Use only natural environmental sound placeholders—wind, insects, water, tools or distant human activity—and leave the final audio track open for the later narrator. End in this outgoing state: The limits of remote sensing are part of the story.
+**Video action:** Start on activity thinning in one area while shrines continue; hard cut to a close material or human action; hard cut toward the next scene. Keep one clear action, no presenter, no lip-sync, and environmental sound only.
 
-**Transition to S29:** The limits of remote sensing are part of the story.
+**Transition:** Let the movement, light, water or material from this scene motivate the next scene.
 
-## S29 — A city hidden in plain sight
+### S28 — Continuing significance
 
-**Duration and narration:** 10 seconds. The major discovery is not one lost palace. It is the recognition that Angkor Wat belonged to an extensive, low-density urban and agricultural system. Narration is added later; do not generate speech or lip sync.
+**Duration:** exactly 10 seconds.
 
-**Image prompt:**
+**Image prompt focus:** later worshippers and reused spaces. Use the universal prompt and locks above; keep the reconstruction visibly interpretive and no-face.
 
-> Custom 3D documentary animation; no presenter; no talking head; no on-screen narrator; cinematic but evidence-led; physically plausible tropical light; historically grounded Khmer architecture and material culture; no photorealism; no modern objects; no fantasy Southeast Asian mash-up; no readable text or logos. Greater Angkor, northwestern Cambodia, with Angkor Wat, its moat and enclosure, Angkor Thom, Ta Prohm, canals, ponds, rice fields, tree-covered settlement mounds and tropical lowland forest. For reconstructed scenes dated 1100–1200 CE, use Khmer faces, Khmer hair and jewellery, wrapped sampot-style lower garments and period-grounded wooden, bamboo, stone and bronze materials. Keep reconstructions visually distinct from measured archaeological evidence. Scene S29: Return to the opening aerial, now with subtle reconstructed settlement layers—mounds, paths, water and tree-covered homes—appearing around the temple. Camera, composition and lighting should make the archaeological claim legible while keeping any reconstruction clearly interpretive.  Exclude modern clothing, modern buildings, electrical infrastructure, tourists, vehicles, logos, captions, subtitles, watermarks and readable text.
+**Narrator:** Indian-English female narrator, Pema voice, calm reflective documentary delivery.
 
-**Paired VideoExpress image-to-multishot prompt:**
+**Exact narration:** “Even as political power shifted, Angkor Wat remained a place of memory, worship and reuse.”
 
-> S29 — Camera pulls back farther than before; hard cut to the temple; hard cut to the full landscape. Keep the camera documentary and observational, with no presenter and no generated narration. Use only natural environmental sound placeholders—wind, insects, water, tools or distant human activity—and leave the final audio track open for the later narrator. End in this outgoing state: The opening image has acquired a city.
+**Video action:** Start on later worshippers and reused spaces; hard cut to a close material or human action; hard cut toward the next scene. Keep one clear action, no presenter, no lip-sync, and environmental sound only.
 
-**Transition to S30:** The opening image has acquired a city.
+**Transition:** Let the movement, light, water or material from this scene motivate the next scene.
 
-## S30 — The new Angkor
+### S29 — Evidence and imagination
 
-**Duration and narration:** 10 seconds. Recent archaeology has shifted the central question from how a temple was built to how a vast society organised land, water, labour, belief and everyday life. Narration is added later; do not generate speech or lip sync.
+**Duration:** exactly 10 seconds.
 
-**Image prompt:**
+**Image prompt focus:** map, trench, ceramics and soil profile. Use the universal prompt and locks above; keep the reconstruction visibly interpretive and no-face.
 
-> Custom 3D documentary animation; no presenter; no talking head; no on-screen narrator; cinematic but evidence-led; physically plausible tropical light; historically grounded Khmer architecture and material culture; no photorealism; no modern objects; no fantasy Southeast Asian mash-up; no readable text or logos. Greater Angkor, northwestern Cambodia, with Angkor Wat, its moat and enclosure, Angkor Thom, Ta Prohm, canals, ponds, rice fields, tree-covered settlement mounds and tropical lowland forest. For reconstructed scenes dated 1100–1200 CE, use Khmer faces, Khmer hair and jewellery, wrapped sampot-style lower garments and period-grounded wooden, bamboo, stone and bronze materials. Keep reconstructions visually distinct from measured archaeological evidence. Scene S30: Final dawn aerial over Angkor Wat and Greater Angkor, with no presenter, no captions baked in, and reconstruction layers fading into the real landscape. Camera, composition and lighting should make the archaeological claim legible while keeping any reconstruction clearly interpretive.  Exclude modern clothing, modern buildings, electrical infrastructure, tourists, vehicles, logos, captions, subtitles, watermarks and readable text.
+**Narrator:** Indian-English female narrator, Pema voice, calm reflective documentary delivery.
 
-**Paired VideoExpress image-to-multishot prompt:**
+**Exact narration:** “Archaeology cannot recover every voice, face or moment; it gives us evidence from which to imagine carefully.”
 
-> S30 — Light rises; hard cut to water; hard cut to forest; hard cut to the temple silhouette matching S01. Keep the camera documentary and observational, with no presenter and no generated narration. Use only natural environmental sound placeholders—wind, insects, water, tools or distant human activity—and leave the final audio track open for the later narrator. End in this outgoing state: End on a calm, evidence-aware sense of wonder.
+**Video action:** Start on map, trench, ceramics and soil profile; hard cut to a close material or human action; hard cut toward the next scene. Keep one clear action, no presenter, no lip-sync, and environmental sound only.
 
-**Transition to S01:** End on a calm, evidence-aware sense of wonder.
+**Transition:** Let the movement, light, water or material from this scene motivate the next scene.
 
-## Sound, caption and cultural notes
+### S30 — A glimpse of the past
 
-- Do not generate narration, dialogue or lip sync. Leave clean space for a later voice track.
-- Use a restrained archaeological sound bed: forest insects, wind, water, distant tools and low non-melodic atmosphere. Avoid invented “ancient” music presented as authentic.
-- Add captions only in post-production after the narration is recorded.
-- Label reconstructions in the final edit, for example “reconstruction based on archaeological evidence”; do not place labels inside generated frames.
-- Avoid claims that every mound is a house, that Angkor was a single centrally planned hydraulic machine, or that the city was suddenly abandoned.
-- Khmer identity should be represented through period-grounded people, clothing, architecture and materials without turning reconstructions into spectacle.
-- Verify all dates, population ranges and recent discovery wording against the linked sources before final publication.
+**Duration:** exactly 10 seconds.
 
-## Manual VideoExpress checklist
+**Image prompt focus:** final dawn aerial of temple and imagined living landscape. Use the universal prompt and locks above; keep the reconstruction visibly interpretive and no-face.
 
-- [ ] Open the [Idea-to-3D Documentary VideoExpress workflow](https://github.com/sidg219/idea-to-3d-documentary-videoexpress).
-- [ ] Create or select stable world and style locks.
-- [ ] Generate the 30 starting images in scene order.
-- [ ] Paste each paired multishot prompt into VideoExpress.
-- [ ] Keep the film no-face: no presenter, no talking head, no lip sync.
-- [ ] Review every reconstructed Khmer costume and face for 1100–1200 CE consistency.
-- [ ] Add a separately recorded narrator later.
-- [ ] Add captions and reconstruction labels in post-production.
-- [ ] Check the 6-minute timeline, continuity, evidence framing and final export.
+**Narrator:** Indian-English female narrator, Pema voice, calm reflective documentary delivery.
+
+**Exact narration:** “Angkor Wat was one sacred centre in a living city—and now, through reconstruction, we can glimpse its past.”
+
+**Video action:** Start on final dawn aerial of temple and imagined living landscape; hard cut to a close material or human action; hard cut toward the next scene. Keep one clear action, no presenter, no lip-sync, and environmental sound only.
+
+**Transition:** Let the movement, light, water or material from this scene motivate the next scene.
+
+## Editorial and cultural notes
+
+- The first 18 scenes are primarily immersive reconstructions; keep the disclaimer visible in post-production, not baked into generated frames.
+- Keep religious activity respectful. Do not invent a specific ceremony, inscription, caste identity or named historical person unless sourced.
+- Show Vishnu-centred early context and later Buddhist reuse as layered history, not a simplistic replacement story.
+- Do not claim every home, garment colour, sound or ritual is known. Make uncertainty visible through soft reconstruction edges and restrained captions.
+- Verify the linked archaeology before publication. Review every clip at exactly 10 seconds; total runtime must be exactly 5:00.
